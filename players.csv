@@ -1,8 +1,8 @@
 Player Name,Position,Team,Slate Type,Date,Role,Salary,Draftable ID,Projected FP,Combined FP,Value,Implied FP,Passing TDs,Rushing Yards,Receiving Yards,Passing Yards,Rush+Rec Yards,Anytime TD,Passing Attempts,Fantasy Score,Headshot URL,Game Start Time,Match Title (Underdog),Game Short Title (Underdog),Venue Name (Underdog),Venue Type (Underdog),Broadcasts (Underdog),Game Start Time (DRAFTTABLE),Injury Status,News Flag
-Conner Weigman,CPT,UH,Showdown Captain Mode,11/28/2026,Showdown Captain Mode Showdown Captain Mode 11/28 9:30PM (BAY @ UH),17100,45104734,28.45,33.02,1.66,51.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,P,Breaking
-Conner Weigman,QB,UH,Showdown Captain Mode,11/28/2026,Showdown Captain Mode Showdown Captain Mode 11/28 9:30PM (BAY @ UH),11400,45104661,28.45,29.6,2.5,34.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,P,Breaking
+Conner Weigman,CPT,UH,Showdown Captain Mode,11/28/2026,Showdown Captain Mode Showdown Captain Mode 11/28 9:30PM (BAY @ UH),17100,45104734,28.45,33.02,1.66,51.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,Breaking
+Conner Weigman,QB,UH,Showdown Captain Mode,11/28/2026,Showdown Captain Mode Showdown Captain Mode 11/28 9:30PM (BAY @ UH),11400,45104661,28.45,29.6,2.5,34.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,Breaking
 Brad Jackson,QB,TXST,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",9300,45096193,29.09,28.92,3.13,27.9,0.5,,,179.5,,0.5,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,
-Conner Weigman,QB,UH,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",9000,45096195,28.45,28.16,3.16,27,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,P,Breaking
+Conner Weigman,QB,UH,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",9000,45096195,28.45,28.16,3.16,27,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,Breaking
 Jesse Legree,WR,ORST,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",9000,45096565,26.94,26.95,2.99,27,,,82,,,,,21.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,
 Jesse Legree,WR,ORST,Saturday 2-Game,11/28/2026,"Saturday 2-Game Saturday 2-Game 11/28 10:00PM, 2 Games",9000,45102798,26.94,26.95,2.99,27,,,82,,,,,21.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,
 Noah Fifita,QB,ARIZ,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",8700,45096197,23.43,23.75,2.69,26.1,1.5,12,,274.5,,,,25.475,,n/a,ASU @ ARIZ,Arizona St @ Arizona,Casino Del Sol Stadium,outdoor,FOX,11/28/2026,,Recent
@@ -248,8 +248,8 @@ Sawyer Anderson,QB,ARIZ,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00P
 Noah White,RB,UTST,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",4500,45096367,3.22,5.27,0.71,13.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,
 Alex Orji,QB,UNLV,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",7300,45096213,1.07,5.24,0.15,21.9,,,,,,,,,,,,,,,,11/28/2026,,
 Vincent Carner,WR,UNLV,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",3000,45096874,4.29,5.23,1.43,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,
-Jahlil McClain,WR,FRES,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",3600,45096694,0,0,0,0,,,12,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,OUT,Breaking
-Jahlil McClain,WR,FRES,Saturday 2-Game,11/28/2026,"Saturday 2-Game Saturday 2-Game 11/28 10:00PM, 2 Games",3600,45102600,0,0,0,0,,,12,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,OUT,Breaking
+Jahlil McClain,WR,FRES,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",3600,45096694,3.99,5.22,1.11,10.8,,,12,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,Q,Breaking
+Jahlil McClain,WR,FRES,Saturday 2-Game,11/28/2026,"Saturday 2-Game Saturday 2-Game 11/28 10:00PM, 2 Games",3600,45102600,3.99,5.22,1.11,10.8,,,12,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,Q,Breaking
 Dre'lon Miller,CPT,BAY,Showdown Captain Mode,11/28/2026,Showdown Captain Mode Showdown Captain Mode 11/28 9:30PM (BAY @ UH),4200,45104768,3.35,5.2,0.8,12.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,
 Tyler Powell,WR,ARIZ,Late Night,11/28/2026,"Late Night Late Night 11/28 9:00PM, 6 Games",3200,45096754,3.98,5.1,1.24,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,
 Matt Coleman,WR,SSU,Showdown Captain Mode,11/28/2026,Showdown Captain Mode Showdown Captain Mode 11/28 11:00PM (SSU @ HAW),8400,45104811,0,5.04,0,25.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,11/28/2026,,
