@@ -1,23 +1,12 @@
 event_id,commence_time,home_team,away_team,spread_home,spread_away,total,ml_home,ml_away,n_books
-2e180a350fe1c67db1b12cf36a1c1324,2026-11-28T23:27:00Z,Oklahoma State Cowboys,Kansas Jayhawks,-2.5,2.5,73.68,-209.92,152.38,13
-6f8b860fa7f8ce3ef4dd841450840e5f,2026-11-28T23:46:13Z,Washington State Cougars,San Diego State Aztecs,-5.91,5.91,34.83,-2501.69,741.0,13
-0a1027a4edb364b492a3fee67086e8bc,2026-11-29T00:05:50Z,Vanderbilt Commodores,Tennessee Volunteers,24.77,-24.77,36.4,5000.0,-10000.0,15
-7f3768e75aa0ea31e6a30cff6cf631be,2026-11-29T00:14:00Z,Indiana Hoosiers,Purdue Boilermakers,-36.07,36.07,41.43,-10000.0,1400.0,15
-a61934112cd5b5c35c2887f1365af5ec,2026-11-29T00:35:00Z,California Golden Bears,Pittsburgh Panthers,-9.46,9.46,46.13,-683.33,402.73,15
-6474599b7377102869153e25af140533,2026-11-29T00:47:07Z,Oregon Ducks,Washington Huskies,-4.39,4.39,49.03,-287.21,204.5,15
-5f74ef6944e660a91381ecf388633c69,2026-11-29T00:49:22Z,Alabama Crimson Tide,Auburn Tigers,-6.57,6.57,67.97,-409.0,274.93,15
-a2ecd43208cb856c8d882906463fdbec,2026-11-29T02:03:03Z,UNLV Rebels,Nevada Wolf Pack,-7.43,7.43,37.0,-384.2,265.93,15
-f825e4c4d512e1c0a6db6ac7d8bc0326,2026-11-29T02:10:00Z,Arizona Wildcats,Arizona State Sun Devils,-8.65,8.65,68.0,-408.47,276.93,15
-3ed1c65f3b2b8392d0ca7c806c559898,2026-11-29T02:35:00Z,Houston Cougars,Baylor Bears,-5.75,5.75,52.85,-251.62,184.44,17
-8e7c8bc1e0c6b7514f811010faaec76d,2026-11-29T02:38:00Z,Utah State Aggies,Texas State Bobcats,6.38,-6.38,50.75,194.22,-260.78,18
-59c0c40d83de9865c9f8da6344349353,2026-11-29T03:00:00Z,Fresno State Bulldogs,Oregon State Beavers,-1.05,1.05,59.98,-117.59,-56.18,21
-bf095bfbd7595f50c6a6062add4655f6,2026-11-29T04:00:00Z,Hawaii Rainbow Warriors,Sacramento State Hornets,-13.47,13.47,39.55,-612.29,437.43,21
-b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Liberty Flames,Jacksonville State Gamecocks,-13.54,13.54,52.31,-556.0,403.45,13
-948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Georgia Southern Eagles,Louisiana Tech Bulldogs,-3.36,3.36,51.29,-155.0,127.4,12
-a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,Boise State Broncos,San Diego State Aztecs,-15.33,15.33,57.93,-756.27,514.45,15
-f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Utah Utes,Texas Tech Red Raiders,-2.58,2.58,60.36,-138.77,115.46,14
-b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,7.12,-7.12,49.73,216.82,-267.36,13
-7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,-2.81,2.81,57.58,-145.62,120.88,18
-10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,-9.38,9.38,44.54,-310.0,248.27,13
-12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,-7.25,7.25,53.27,-276.56,219.89,11
-ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,1.25,-1.25,40.75,-112.0,-113.33,3
+bf095bfbd7595f50c6a6062add4655f6,2026-11-29T04:05:48Z,Hawaii Rainbow Warriors,Sacramento State Hornets,-3.0,3.0,33.57,-229.4,164.67,15
+b1917ee07022b77bfd3b3d8be9123f28,2026-12-04T23:00:00Z,Liberty Flames,Jacksonville State Gamecocks,-13.68,13.68,52.31,-574.07,412.43,16
+948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Georgia Southern Eagles,Louisiana Tech Bulldogs,-3.33,3.33,51.35,-155.0,128.45,13
+a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,Boise State Broncos,San Diego State Aztecs,-16.11,16.11,57.92,-779.5,533.75,18
+f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Utah Utes,Texas Tech Red Raiders,-2.66,2.66,60.62,-139.75,116.06,17
+b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,7.25,-7.25,49.69,215.14,-267.57,16
+7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,-3.0,3.0,58.19,-145.62,121.56,18
+10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,-9.61,9.61,44.53,-320.77,252.0,15
+95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,-13.29,13.29,39.43,-551.2,413.4,7
+12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,-7.27,7.27,52.89,-278.25,222.0,14
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,-0.5,0.5,40.75,-115.8,-110.2,5
