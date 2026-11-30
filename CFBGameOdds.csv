@@ -1,12 +1,12 @@
 event_id,commence_time,home_team,away_team,spread_home,spread_away,total,ml_home,ml_away,n_books
-948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Georgia Southern Eagles,Louisiana Tech Bulldogs,-3.27,3.27,51.71,-161.19,134.14,21
-b1917ee07022b77bfd3b3d8be9123f28,2026-12-05T00:00:00Z,Liberty Flames,Jacksonville State Gamecocks,-13.65,13.65,52.05,-570.81,410.14,21
-a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,Boise State Broncos,San Diego State Aztecs,-16.43,16.43,57.9,-788.75,527.65,20
-f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Utah Utes,Texas Tech Red Raiders,-2.53,2.53,61.5,-143.1,118.9,20
-30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,New Mexico Lobos,North Dakota State Bison,-6.87,6.87,40.1,-273.95,218.6,20
-b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,7.53,-7.53,49.67,237.57,-300.86,21
-7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,-3.23,3.23,58.45,-162.0,134.62,21
-10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,-9.5,9.5,44.48,-346.57,269.57,21
-95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,-13.95,13.95,38.83,-588.45,424.15,20
-12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,-7.5,7.5,52.88,-304.52,240.14,21
+948338a4774b4264af4f2c4b4d603099,2026-12-05T00:00:00Z,Georgia Southern Eagles,Louisiana Tech Bulldogs,-3.17,3.17,51.71,-160.57,133.71,21
+b1917ee07022b77bfd3b3d8be9123f28,2026-12-05T00:00:00Z,Liberty Flames,Jacksonville State Gamecocks,-13.65,13.65,52.05,-573.43,411.33,21
+a91ec7ebf1a48ebc073c185bcc4feff5,2026-12-05T01:00:00Z,Boise State Broncos,San Diego State Aztecs,-16.2,16.2,57.88,-794.5,531.4,20
+f88bd531ffad85e814601239984360c9,2026-12-05T01:00:00Z,Utah Utes,Texas Tech Red Raiders,-2.53,2.53,61.48,-143.35,119.15,20
+30ee5ae0bc59c273c7af14e8d87d3e05,2026-12-05T02:00:00Z,New Mexico Lobos,North Dakota State Bison,-6.92,6.92,40.0,-275.2,220.35,20
+b068208fbe9e48086225135cd7490938,2026-12-05T17:00:00Z,Buffalo Bulls,Toledo Rockets,7.53,-7.53,49.67,238.29,-301.1,21
+7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:00:00Z,Miami Hurricanes,Wake Forest Demon Deacons,-3.27,3.27,58.45,-162.1,134.71,21
+10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,-9.5,9.5,44.48,-353.71,274.1,21
+95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,-13.8,13.8,38.81,-583.43,418.0,21
+12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,-7.5,7.5,53.43,-304.76,240.38,21
 ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,-1.14,1.14,40.5,-114.83,-107.83,12
