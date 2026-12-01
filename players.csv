@@ -1,75 +1,75 @@
 Player Name,Position,Team,Slate Type,Date,Role,Salary,Draftable ID,Projected FP,Combined FP,Value,Implied FP,Passing TDs,Rushing Yards,Receiving Yards,Passing Yards,Rush+Rec Yards,Anytime TD,Passing Attempts,Fantasy Score,Headshot URL,Game Start Time,Match Title (Underdog),Game Short Title (Underdog),Venue Name (Underdog),Venue Type (Underdog),Broadcasts (Underdog),Game Start Time (DRAFTTABLE),Injury Status,News Flag
 Devon Dampier,QB,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",9800,45172874,27.14,27.41,2.77,29.4,0.5,47.5,,200,,,28.5,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,Breaking
-Malachi Toney,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8800,45174072,25.68,25.81,2.92,26.4,,,69,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
+Malachi Toney,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8800,45174072,25.58,25.73,2.91,26.4,,,69,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
 Tayven Jackson,QB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6500,45173536,24.47,23.48,3.76,19.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Dylan Riley,RB,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",9100,45172978,21.86,22.84,2.4,27.3,,49.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Recent
 Jahiem White,RB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7500,45173702,22.27,22.32,2.97,22.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Chris Jimerson Jr.,QB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45173674,24.3,22.14,5.4,13.5,,,,,,,,,,,,,,,,12/5/2026,,
 Nathan Hayes,QB,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6500,45172894,21.75,21.3,3.35,19.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Caden Creel,QB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",8000,45172880,20.47,20.97,2.56,24,0.5,34.5,,181,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
+Charlie Becker,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8100,45174077,20.26,20.99,2.5,24.3,,,71,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Rasean Jones,WR,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7700,45173203,20.38,20.92,2.65,23.1,,,,,,,,,,,,,,,,12/4/2026,,Recent
-Charlie Becker,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8100,45174077,20.07,20.83,2.48,24.3,,,71,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Thomas Castellanos,QB,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",8300,45172878,20.27,20.74,2.44,24.9,1,33.5,,149.5,,0.5,25.5,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
-Darian Mensah,QB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",9000,45173494,19.69,20.56,2.19,27,1.5,7,,236.5,,,37.5,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
-Gio Lopez,QB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8600,45173499,19.79,20.51,2.3,25.8,0.5,12,,223,,,29.5,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
-Maddux Madsen,QB,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7800,45172882,19.91,20.4,2.55,23.4,1.5,4.5,,174.5,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Recent
+Thomas Castellanos,QB,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",8300,45172878,20.38,20.83,2.45,24.9,1,33.5,,149.5,,0.5,25.5,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
+Caden Creel,QB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",8000,45172880,20.07,20.62,2.51,24,0.5,34.5,,181,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
+Gio Lopez,QB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8600,45173499,19.75,20.48,2.3,25.8,0.5,12,,223,,,29.5,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
+Darian Mensah,QB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",9000,45173494,19.51,20.41,2.17,27,1.5,7,,236.5,,,37.5,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
+Maddux Madsen,QB,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7800,45172882,19.89,20.38,2.55,23.4,1.5,4.5,,174.5,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Recent
 Justin Stevenson,WR,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6500,45174107,20.45,20.26,3.15,19.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Scottre Humphrey,RB,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6700,45172990,20.09,20.09,3,20.1,,,,,,,,,,,,,,,,12/4/2026,P,Breaking
 Grant Wilson,QB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6700,45173534,20.02,20.04,2.99,20.1,,,,,,,,,,,,,,,,12/5/2026,,
-Carlos Hernandez,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8000,45174083,18.75,19.7,2.34,24,,,67,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
-J'Koby Williams,RB,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",8800,45172981,18.39,19.67,2.09,26.4,,52,10.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
-Messiah Burch,RB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6900,45173717,19.36,19.6,2.81,20.7,,90.5,,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Breaking
-Gunner Stockton,QB,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7700,45173513,16.95,17.81,2.2,23.1,0.5,10,,185,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
-Kam Davis,RB,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7300,45172984,16.8,17.72,2.3,21.9,,71.5,,,,,,,,12/30/1899,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,Breaking
+J'Koby Williams,RB,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",8800,45172981,18.37,19.66,2.09,26.4,,52,10.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
+Messiah Burch,RB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6900,45173717,19.4,19.64,2.81,20.7,,90.5,,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Breaking
+Carlos Hernandez,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8000,45174083,18.66,19.62,2.33,24,,,67,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
+Gunner Stockton,QB,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7700,45173513,16.97,17.82,2.2,23.1,0.5,10,,185,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
+Kam Davis,RB,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7300,45172984,16.8,17.71,2.3,21.9,,71.5,,,,,,,,12/30/1899,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,Breaking
 Will Henderson III,RB,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6100,45173738,17.48,17.64,2.87,18.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
-Nick Marsh,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6600,45174102,17.08,17.57,2.59,19.8,,,53,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Max Johnson,QB,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6000,45172898,17.43,17.53,2.91,18,1.5,,,209,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Nick Marsh,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6600,45174102,16.93,17.44,2.56,19.8,,,53,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+CJ Miller,RB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7200,45173707,16.55,17.36,2.3,21.6,,63,7.5,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
 Kiefer Sibley,RB,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6200,45172996,17.02,17.34,2.74,18.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
-CJ Miller,RB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7200,45173707,16.15,17.03,2.24,21.6,,67.5,8,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
-Deshawn Purdie,QB,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7300,45172890,16.19,16.99,2.22,21.9,0.5,19.5,,160.5,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
-John Alan Richter,QB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6300,45173541,16.46,16.8,2.61,18.9,0.5,0.5,,159.5,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Deshawn Purdie,QB,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7300,45172890,16.17,16.97,2.22,21.9,0.5,19.5,,160.5,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
 Owen McCown,QB,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6100,45173544,16.3,16.7,2.67,18.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Jackson Williams,WR,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6100,45173215,16,16.46,2.62,18.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Blake Baker,QB,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5700,45172900,16.28,16.38,2.86,17.1,1,14.5,,153.5,,,22.5,,,n/a,LT @ GASO,LA Tech @ GA Southern,Allen E. Paulson Stadium,outdoor,ESPN,12/4/2026,,
+Blake Baker,QB,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5700,45172900,16.29,16.39,2.86,17.1,1,14.5,,153.5,,,22.5,,,n/a,LT @ GASO,LA Tech @ GA Southern,Allen E. Paulson Stadium,outdoor,ESPN,12/4/2026,,
 Mason Cumbie,QB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5100,45173563,16.6,16.34,3.25,15.3,,,,,,,,,,,,,,,,12/5/2026,,
 Mark Fletcher Jr.,RB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7000,45173713,15.43,16.32,2.2,21,,51,8,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
+John Alan Richter,QB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6300,45173541,15.67,16.12,2.49,18.9,0.5,0.5,,159.5,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 A'Marion Peterson,RB,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5500,45173754,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,Breaking
-Josh Hoover,QB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7000,45173524,15.24,16.04,2.18,21,1,4.5,,185,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Adjatay Dabbs,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6200,45174116,15.45,16.02,2.49,18.6,,,39.5,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
 Nico Iamaleava,QB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45173616,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,
-Alex Taylor,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5800,45173221,15.6,15.93,2.69,17.4,,,55.5,,,,,,,n/a,LT @ GASO,LA Tech @ GA Southern,Allen E. Paulson Stadium,outdoor,ESPN,12/4/2026,,
-Cooper Barkate,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6900,45174090,14.7,15.78,2.13,20.7,,,39.5,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
-Braden Pegan,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6700,45173206,14.41,15.43,2.15,20.1,,,45.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
+Adjatay Dabbs,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6200,45174116,15.4,15.98,2.48,18.6,,,52,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
+Alex Taylor,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5800,45173221,15.6,15.92,2.69,17.4,,,55.5,,,,,,,n/a,LT @ GASO,LA Tech @ GA Southern,Allen E. Paulson Stadium,outdoor,ESPN,12/4/2026,,
+Cooper Barkate,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6900,45174090,14.68,15.76,2.13,20.7,,,39.5,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
+Josh Hoover,QB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7000,45173524,14.75,15.62,2.11,21,1,4.5,,185,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Braden Pegan,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6700,45173206,14.37,15.4,2.15,20.1,,,45.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
 Makai Jackson,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6300,45173212,14.59,15.37,2.32,18.9,,,39.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,Q,Breaking
 Wayshawn Parker,RB,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7000,45172987,13.96,15.22,1.99,21,,19.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
-Arch Manning,QB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7200,45173517,14.2,15.09,1.97,21.6,0.5,11.5,,172,,,27.5,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
+Arch Manning,QB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7200,45173517,14.19,15.08,1.97,21.6,0.5,11.5,,172,,,27.5,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
 Mekhi Anderson,WR,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4600,45174160,15.12,14.86,3.29,13.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Elijah Holmes,QB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45173678,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,
 Nate Frazier,RB,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6800,45173723,13.32,14.74,1.96,20.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,Q,Breaking
-Eli Finley,WR,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5700,45173224,14.11,14.64,2.47,17.1,,,45.5,,,,,,,n/a,LT @ GASO,LA Tech @ GA Southern,Allen E. Paulson Stadium,outdoor,ESPN,12/4/2026,,
+Eli Finley,WR,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5700,45173224,14.09,14.63,2.47,17.1,,,45.5,,,,,,,n/a,LT @ GASO,LA Tech @ GA Southern,Allen E. Paulson Stadium,outdoor,ESPN,12/4/2026,,
 Lucky Sutton,RB,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6000,45173002,13.61,14.49,2.27,18,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Connor Walendzak,RB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6200,45173732,13.64,14.43,2.2,18.6,,56,8.5,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
 Sire Gaines,RB,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6500,45172993,13.12,14.27,2.02,19.5,,29.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Recent
 Javion Kinnard,RB,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5600,45173008,13.6,14.24,2.43,16.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Jaylon Hawkins,WR,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5400,45173230,13.78,14.21,2.55,16.2,,,24.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Connor Walendzak,RB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6200,45173732,13.24,14.1,2.14,18.6,,54.5,8,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
 Jalen Mickens,WR,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6500,45173209,12.75,13.96,1.96,19.5,,,40,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Wayne Knight,RB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7700,45173699,12.03,13.8,1.56,23.1,,23.5,10,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
+Wayne Knight,RB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7700,45173699,12.18,13.93,1.58,23.1,,23.5,10,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
 Jayden Denegal,QB,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5000,45172910,13.48,13.79,2.7,15,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Kenny Johnson,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5900,45173218,12.68,13.58,2.15,17.7,,,29.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
-Raleek Brown,RB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6500,45173727,12.23,13.39,1.88,19.5,,30.5,8.5,,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
+Kenny Johnson,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5900,45173218,12.76,13.65,2.16,17.7,,,29.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
+Raleek Brown,RB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6500,45173727,12.27,13.43,1.89,19.5,,30.5,8.5,,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
 Ryan Wingo,WR,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6400,45174112,12.01,13.31,1.88,19.2,,,36,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Ashton Hollins,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173981,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
 Daniel Bray,RB,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6100,45172999,11.79,13.09,1.93,18.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
-Talyn Taylor,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6800,45174096,11.44,13.06,1.68,20.4,,,33.5,,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
-Deondre Johnson,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5500,45173227,12.29,13.05,2.23,16.5,,,40.5,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
-Chance Morrow,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6100,45174120,11.85,13.01,1.94,18.3,,,32,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Breaking
+Talyn Taylor,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6800,45174096,11.43,13.05,1.68,20.4,,,33.5,,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
+Deondre Johnson,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5500,45173227,12.28,13.04,2.23,16.5,,,40.5,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
+Chance Morrow,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6100,45174120,11.84,13,1.94,18.3,,,19.5,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Breaking
 DJ Scott,RB,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5500,45173011,12.07,12.95,2.19,16.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Hollywood Smothers,RB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173974,12.63,12.5,3.16,12,,,,,,,,,,,,,,,,12/5/2026,,
 Mikey Matthews,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174646,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,
-Jason Wright,QB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5500,45173556,11.88,12.43,2.16,16.5,0.5,14.5,,148,,,22.5,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Breaking
 David Amador II,WR,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4300,45174176,12.31,12.43,2.86,12.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Jason Wright,QB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5500,45173556,11.87,12.42,2.16,16.5,0.5,14.5,,147.5,,,22.5,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Breaking
 Corri Milliner,WR,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45174164,12.09,12.37,2.69,13.5,,,,,,,,,,,,,,,,12/5/2026,,
-Josh Dallas,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4800,45173245,11.5,12.02,2.4,14.4,,,32,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Josh Dallas,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4800,45173245,11.48,12,2.39,14.4,,,32,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Troy Omeire,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173533,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
 Turbo Richard,RB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5700,45173750,10.61,11.9,1.86,17.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Kyle Koch,WR,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3700,45174201,12,11.82,3.24,11.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
@@ -77,55 +77,55 @@ Max Reese,WR,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",37
 Ty Clark III,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173873,11.57,11.66,2.89,12,,,,,,,,,,,,,,,,12/5/2026,,
 Chauncey Bowens,RB,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45173759,10.56,11.63,1.99,15.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Vandrevius Jacobs,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5700,45174125,10.01,11.43,1.76,17.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
-Deuce Lawrence,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5900,45173741,10.2,11.4,1.73,17.7,,46,4.5,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
-Semaj Morgan,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5000,45174149,10.43,11.25,2.09,15,,,19.5,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Terrance Carter Jr.,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5100,45173236,10.28,11.18,2.01,15.3,,,36.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Marcus Calwise Jr.,WR,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5200,45173233,10.17,11.15,1.96,15.6,,,41.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Terrance Carter Jr.,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5100,45173236,10.49,11.35,2.06,15.3,,,36.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Semaj Morgan,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5000,45174149,10.37,11.2,2.07,15,,,19.5,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Reis Kessel,WR,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3600,45173320,11.11,11.05,3.09,10.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Javian Mallory,RB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5800,45173745,9.63,11.03,1.66,17.4,,19.5,,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
+Marcus Calwise Jr.,WR,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5200,45173233,10,11.01,1.92,15.6,,,41.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Cade Keith,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4700,45173248,10.24,11.01,2.18,14.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Emmett Mosley V,WR,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4800,45174155,10.19,10.95,2.12,14.4,,,45.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Emmett Mosley V,WR,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4800,45174155,10.18,10.94,2.12,14.4,,,45.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jaylon Coleman,RB,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5100,45173020,9.76,10.87,1.91,15.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Javian Mallory,RB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5800,45173745,9.33,10.78,1.61,17.4,,19.5,,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
+Deuce Lawrence,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5900,45173741,9.49,10.8,1.61,17.7,,46,4.5,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
 Stone Saunders,QB,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4800,45172912,10.09,10.78,2.1,14.4,0.5,,,124.5,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Mekhi Collins,WR,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4600,45173260,9.81,10.61,2.13,13.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Craig Dandridge,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45174140,9.39,10.56,1.77,15.9,,,30.5,,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
+Craig Dandridge,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45174140,9.38,10.55,1.77,15.9,,,30.5,,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
 Rayshun Hurt,RB,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5000,45173023,9.41,10.53,1.88,15,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Ty Dieffenbach,QB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45173560,9.51,10.4,1.79,15.9,0.5,,,127,,,27.5,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Breaking
+Ty Dieffenbach,QB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45173560,9.54,10.43,1.8,15.9,0.5,,,127,,,27.5,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Breaking
 Toa Fa'avae,QB,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5100,45172908,9.11,10.35,1.79,15.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Jack Foley,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5600,45174130,8.91,10.33,1.59,16.8,,,30,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
-Luke Gilbert,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4500,45173266,9.53,10.24,2.12,13.5,,,28,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
-Jamari Person,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4600,45173257,9.31,10.12,2.02,13.8,,,14.5,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,Breaking
-Lee Beebe Jr.,RB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5000,45173770,8.99,10.08,1.8,15,,54.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Jack Foley,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5600,45174130,8.92,10.34,1.59,16.8,,,27.5,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
+Luke Gilbert,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4500,45173266,9.52,10.24,2.12,13.5,,,28,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
+Lee Beebe Jr.,RB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5000,45173770,9.07,10.14,1.81,15,,54.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Jamari Person,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4600,45173257,9.3,10.11,2.02,13.8,,,14.5,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,Breaking
 Keenan Jackson Jr.,RB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173998,9.54,10.03,2.38,12,,,,,,,,,,,,,,,,12/5/2026,,
 Andre Greene Jr.,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4400,45173272,9.12,9.94,2.07,13.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Elija Lofton,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45174185,0,0,0,0,,,9.5,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,OUT,Breaking
 Daylyn Upshaw,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5100,45174145,8.41,9.65,1.65,15.3,,,19.5,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
 Terrance Shelton Jr.,RB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4900,45173776,8.21,9.5,1.67,14.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Bryson Hammer,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3800,45174189,9.06,9.49,2.39,11.4,,,31.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Bryson Hammer,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3800,45174189,9.06,9.49,2.39,11.4,,,31.5,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
 Quinten Joyner,RB,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4500,45173041,8.46,9.47,1.88,13.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Daryl Barnett Jr.,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3600,45174219,9.17,9.47,2.55,10.8,,,41.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Daryl Barnett Jr.,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3600,45174219,9.14,9.44,2.54,10.8,,,41.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Dwight Phillips Jr.,RB,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5100,45173765,7.77,9.28,1.52,15.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Taeo Todd,RB,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4500,45173044,8.23,9.28,1.83,13.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Autavius Ison,RB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45173798,8.18,9.24,1.82,13.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Jamill Williams,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4900,45173239,8.03,9.23,1.64,14.7,,,19,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
+Matt Wagner,WR,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4700,45173254,8.14,9.21,1.73,14.1,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 David Mbadinga,RB,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4800,45173032,7.84,9.15,1.63,14.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 DJ Allen Jr.,WR,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3300,45174317,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,Recent
-Aidan Mizell,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4200,45174179,8.28,9.06,1.97,12.6,,,19.5,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Aidan Mizell,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4200,45174179,8.29,9.06,1.97,12.6,,,19.5,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
 Jeremiah Ware,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4200,45173278,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,Recent
-Nathan Acevedo,WR,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4500,45173263,7.96,8.96,1.77,13.5,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Matt Wagner,WR,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4700,45173254,7.76,8.9,1.65,14.1,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Jamill Williams,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4900,45173239,7.73,8.98,1.58,14.7,,,19,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
 Bert Emanuel Jr.,WR,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3900,45173293,7.98,8.72,2.05,11.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Jermaine Bishop Jr.,WR,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174225,8.22,8.68,2.35,10.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Cameron Dickey,RB,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5800,45173005,6.27,8.5,1.08,17.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Nathan Acevedo,WR,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4500,45173263,7.37,8.47,1.64,13.5,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Tyrese Woodgett,RB,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4600,45173038,7.03,8.38,1.53,13.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Creed Whittemore,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4400,45173269,7.18,8.26,1.63,13.2,,,20.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,Breaking
 River Helms,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4100,45173281,7.17,8.2,1.75,12.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Creed Whittemore,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4400,45173269,7.05,8.16,1.6,13.2,,,20.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,Breaking
 Brandon High Jr.,RB,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4200,45173820,6.98,8.1,1.66,12.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Akeem Wright,WR,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4300,45173275,6.98,8.05,1.62,12.9,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Jalen Likely,RB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5300,45173014,6.24,7.98,1.18,15.9,,17,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Jalen Likely,RB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5300,45173014,6.25,7.99,1.18,15.9,,17,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 CharMar Brown,RB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173900,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,
 Myles Mitchell,RB,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4400,45173050,6.61,7.93,1.5,13.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Darius Copeland,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4000,45173284,6.91,7.83,1.73,12,,,4.5,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,Breaking
+Darius Copeland,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4000,45173284,6.9,7.82,1.73,12,,,4.5,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,Breaking
 Andrew Burnette,RB,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4700,45173035,6.22,7.79,1.32,14.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Bailen George,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4700,45173251,6.2,7.78,1.32,14.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
 Hunter Andrews,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3600,45173311,7,7.76,1.95,10.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
@@ -136,9 +136,9 @@ Brendon Haygood,RB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Gam
 Malcolm Simmons,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4800,45173242,5.81,7.52,1.21,14.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Coy Eakin,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3900,45173290,6.4,7.46,1.64,11.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Brandon Young Jr.,WR,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3400,45174276,6.74,7.43,1.98,10.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Noah Bennee,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3900,45173296,6.43,7.37,1.65,11.7,,,18,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
+Anthony Woods,RB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4700,45173784,5.8,7.3,1.23,14.1,,10.5,,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Dalton Carnes,WR,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3100,45174374,6.76,7.27,2.18,9.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Anthony Woods,RB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4700,45173784,5.72,7.23,1.22,14.1,,10.5,,,,,,,,n/a,IND @ UCLA,Indiana @ UCLA,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Noah Bennee,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3900,45173296,6.19,7.18,1.59,11.7,,,18,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
 Davion Chandler,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3400,45174261,6.41,7.17,1.89,10.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Baron Tipton,WR,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3300,45174312,6.48,7.16,1.96,9.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Chaston Ditta,QB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45173666,5.53,7.12,1.23,13.5,,,,,,,,,,,,,,,,12/5/2026,,
@@ -148,14 +148,14 @@ Talyn Shettron,WR,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3800,
 Michael Terry III,RB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4300,45173809,5.67,6.98,1.32,12.9,,9.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Adarion Nettles,RB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173988,5.72,6.98,1.43,12,,,,,,,,,,,,,,,,12/5/2026,,
 Kenny Thomas,RB,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4000,45173083,5.73,6.98,1.43,12,,,,,,,,,,,,,,,,12/4/2026,,
-Antonio Meeks,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3600,45174213,6.11,6.95,1.7,10.8,,,20,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Antonio Meeks,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3600,45174213,6.13,6.97,1.7,10.8,,,20,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Peyton Jones,RB,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4300,45173053,5.43,6.92,1.26,12.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Dante Dowdell,RB,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173949,5.64,6.91,1.41,12,,,,,,,,,,,,,,,,12/5/2026,,
 Bo Walker,RB,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4800,45173780,5.03,6.9,1.05,14.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Isiah Canion,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174235,5.97,6.88,1.71,10.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 London Humphreys,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3300,45174304,6.09,6.85,1.85,9.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Jamar Searcy,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45173793,5.36,6.82,1.19,13.5,,11,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Darius Cannon,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4000,45173287,5.6,6.75,1.4,12,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Jamar Searcy,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45173793,5.36,6.83,1.19,13.5,,11,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Darius Cannon,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4000,45173287,5.52,6.68,1.38,12,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Chase Campbell,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173452,6.07,6.66,2.02,9,,,,,,,,,,,,,,,,12/4/2026,,
 Jaylen Andrews,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3400,45174271,5.7,6.6,1.68,10.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Sawyer Seidl,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173862,5.24,6.59,1.31,12,,,,,,,,,,,,,,,,12/5/2026,,
@@ -166,12 +166,12 @@ Barry Kpeenu,RB,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4200,
 Chris Kiel,WR,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3200,45173359,5.55,6.36,1.73,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Larry Simmons,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3500,45173326,5.37,6.3,1.54,10.5,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
 Byrd Ficklin,QB,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",8800,45172876,1.26,6.29,0.14,26.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
-Terron Kellman,RB,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4900,45173026,4.4,6.26,0.9,14.7,,17.5,,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
-Micah Hudson,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3800,45173302,5.04,6.18,1.33,11.4,,,15,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
-Shazz Preston,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174239,5.2,6.16,1.49,10.5,,,10.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Terron Kellman,RB,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4900,45173026,4.42,6.27,0.9,14.7,,19,,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
+Micah Hudson,WR,TTU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3800,45173302,5.02,6.17,1.32,11.4,,,15,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
+Shazz Preston,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174239,5.21,6.16,1.49,10.5,,,10.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 AJ Wilson,WR,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3600,45174207,4.92,6.1,1.37,10.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Bryce Randolph,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45174092,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
-Ricky Johnson,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3700,45173308,4.94,6.05,1.33,11.1,,,4.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
+Ricky Johnson,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3700,45173308,4.82,5.95,1.3,11.1,,,4.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
 Khristian Lando,RB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4200,45173059,4.22,5.9,1.01,12.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Jacob Bostick,WR,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3400,45173332,4.83,5.9,1.42,10.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Joshua Moore,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174538,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,
@@ -186,7 +186,7 @@ Justus Savage,RB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",410
 Luke Moga,QB,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5400,45172906,2.95,5.6,0.55,16.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
 Luke Nickel,QB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8300,45173505,0.69,5.53,0.08,24.9,,,,,,,,,,,,,,,,12/5/2026,,
 Ronnel Johnson,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3300,45173341,4.43,5.53,1.34,9.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Brian Rowe Jr.,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174246,4.3,5.42,1.23,10.5,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brian Rowe Jr.,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174246,4.41,5.5,1.26,10.5,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Ben Ford,WR,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3500,45173329,4.15,5.42,1.18,10.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Cameron Mathews,RB,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4200,45173056,3.62,5.41,0.86,12.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Steele Pizzella,QB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",8000,45173509,0.72,5.38,0.09,24,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
@@ -195,8 +195,8 @@ Elyiss Williams,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Gam
 Lucas Farrington,RB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4400,45173047,3.37,5.34,0.77,13.2,,,,,,,,,,,,,,,,12/4/2026,,
 Vance Spafford,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174427,4.35,5.28,1.45,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Michael Masunas,WR,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3200,45174334,4.19,5.27,1.31,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Patrick Clacks III,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3200,45174340,4.29,5.25,1.34,9.6,,,16.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Lawson Luckie,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3200,45174329,4.28,5.24,1.34,9.6,,,14.5,,,,,,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
-Patrick Clacks III,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3200,45174340,4.25,5.22,1.33,9.6,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Zeke Wimbush,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3100,45173383,4.16,5.19,1.34,9.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Jaivian Thomas,RB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4100,45173825,3.39,5.17,0.83,12.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Josiah Martin,WR,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3400,45174257,3.84,5.12,1.13,10.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
@@ -211,8 +211,8 @@ Jack Moran,QB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7600,4
 Sean Cuono,RB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173903,3.06,4.85,0.77,12,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jayreon Campbell,RB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173907,3.06,4.85,0.77,12,,,,,,,,,,,,,,,,12/5/2026,,
 Jay Wilkerson,WR,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3200,45173344,3.62,4.82,1.13,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
+Sam Lee,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3300,45174293,3.67,4.79,1.11,9.9,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Isiah St. Romain,WR,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3200,45173356,3.54,4.75,1.11,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Sam Lee,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3300,45174293,3.61,4.74,1.09,9.9,,,12.5,,,,,,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
 Taylor Bradshaw,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3200,45173350,3.44,4.67,1.08,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Breaking
 Ty Cummings,RB,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4000,45173149,2.82,4.66,0.7,12,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Turner Helton,QB,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5600,45172902,1.57,4.61,0.28,16.8,,,,,,,,,,,,,,,,12/4/2026,,
