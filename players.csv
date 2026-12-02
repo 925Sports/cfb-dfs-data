@@ -641,8 +641,8 @@ Tripp Walsh,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3200,45
 Tripp Walsh,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3200,45188947,3.34,4.59,1.04,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Recent
 Karle Lacey Jr.,QB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6800,45173529,0.63,4.58,0.09,20.4,,,,,,,,,,,,,,,,12/5/2026,,
 Ronnel Johnson,WR,JACST,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 6:00PM (JACST @ LIB),2400,45189586,3.91,4.57,1.63,7.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Shawn Miller,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173491,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,Recent
-Shawn Miller,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45188861,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,Recent
+Shawn Miller,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173491,3.46,4.56,1.15,9,,,,,,,,,,,,,,,,12/4/2026,Q,Recent
+Shawn Miller,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45188861,3.46,4.56,1.15,9,,,,,,,,,,,,,,,,12/4/2026,Q,Recent
 Vance Spafford,WR,MIA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),1800,45192160,4.35,4.56,2.42,5.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Madden Iamaleava,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6800,45192296,0.59,4.55,0.09,20.4,,,,,,,,,,,,,,,,12/5/2026,,
 Zeke Wimbush,WR,LIB,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 6:00PM (JACST @ LIB),2000,45189588,4.16,4.53,2.08,6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
@@ -755,7 +755,7 @@ Miles Campbell,WR,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Gam
 Miles Campbell,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191761,2.35,3.68,0.78,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Tyler Morris,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1600,45192323,3.43,3.68,2.14,4.8,,,7.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Cedric Kouemi,RB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4100,45173068,1.52,3.67,0.37,12.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Shawn Miller,CPT,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45190019,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,Recent
+Shawn Miller,CPT,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45190019,3.46,3.66,2.3,4.5,,,,,,,,,,,,,,,,12/4/2026,Q,Recent
 Sacovie White-Helton,CPT,UGA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),3600,45192555,1.86,3.65,0.52,10.8,,,,,,,,,,,,,,,,12/5/2026,,
 Brayden Loftin,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),3300,45192391,2.26,3.64,0.68,9.9,,,4.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Logan Conklin,WR,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3100,45173389,2.2,3.62,0.71,9.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
@@ -832,7 +832,7 @@ Bryce Taylor,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdo
 Josh Placzek,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5700,45192385,0,3.42,0,17.1,,,,,,,,,,,,,,,,12/5/2026,,
 Noah Fox-Flores,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1200,45192325,3.36,3.41,2.8,3.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Zhaiel Smith,CPT,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),2400,45189972,2.44,3.39,1.02,7.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Shawn Miller,WR,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189934,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,Recent
+Shawn Miller,WR,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189934,3.46,3.36,3.46,3,,,,,,,,,,,,,,,,12/4/2026,Q,Recent
 Jameson Scissum,WR,JACST,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 6:00PM (JACST @ LIB),1800,45189589,2.84,3.35,1.58,5.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Sean Cuono,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1500,45192399,3.06,3.35,2.04,4.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Nick Osho,RB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173992,1.16,3.33,0.29,12,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
@@ -1314,7 +1314,7 @@ Shey Williams,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Game
 Aaron Clark,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174829,0,1.8,0,9,,,,,,,,,,,,,,,,12/5/2026,,
 Alvin Jones III,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174832,0,1.8,0,9,,,,,,,,,,,,,,,,12/5/2026,,
 Terrell Richards,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174835,0,1.8,0,9,,,,,,,,,,,,,,,,12/5/2026,,
-Jeremiah Watkins,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174838,0,1.8,0,9,,,,,,,,,,,,,,,,12/5/2026,D,
+Jeremiah Watkins,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174838,0,1.8,0,9,,,,,,,,,,,,,,,,12/5/2026,,
 Jack Eskridge,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174841,0,1.8,0,9,,,,,,,,,,,,,,,,12/5/2026,,
 Ty Rupe,WR,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174844,0,1.8,0,9,,,,,,,,,,,,,,,,12/5/2026,,
 Will Traylor,WR,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174847,0,1.8,0,9,,,,,,,,,,,,,,,,12/5/2026,,
@@ -1354,7 +1354,7 @@ Trey Moore,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,451
 Aldin Bilalbegovic,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173482,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
 Joey Olsen,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173485,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
 Enrique Zatarain,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173488,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
-Dorian Patterson,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173504,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
+Dorian Patterson,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173504,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,Q,
 Kader Diop,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173510,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
 Evan Wysong,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173515,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
 Abraham Williams,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173522,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
@@ -1522,7 +1522,7 @@ Lincoln Dunn,WR,BSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,4518
 Elijah Muliufi,WR,SDSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45189379,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
 Jack Ellis,WR,SDSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45189382,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
 Jacob Maldonado,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45189388,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
-Dorian Patterson,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45189391,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
+Dorian Patterson,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45189391,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,Q,
 Trey Moore,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45189397,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
 Enrique Zatarain,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45189400,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
 Kye Schlichting,WR,NDSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45189405,0,1.8,0,9,,,,,,,,,,,,,,,,12/4/2026,,
@@ -1710,7 +1710,7 @@ Jonathan Harvey,CPT,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode S
 Gatlin Empey,CPT,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45189979,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/4/2026,,
 Charles Ross III,CPT,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45189981,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/4/2026,,
 Jeremiah Patterson,CPT,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45189986,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/4/2026,,
-Dorian Patterson,CPT,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45189988,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
+Dorian Patterson,CPT,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45189988,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/4/2026,Q,
 Dylan Vokal,CPT,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45189990,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/4/2026,,
 Trey Moore,CPT,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45189991,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/4/2026,,
 Joey Olsen,CPT,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1500,45189992,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/4/2026,,
@@ -1882,7 +1882,7 @@ Jonathan Harvey,RB,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Sh
 Gatlin Empey,RB,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189894,0,0.6,0,3,,,,,,,,,,,,,,,,12/4/2026,,
 Charles Ross III,RB,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189896,0,0.6,0,3,,,,,,,,,,,,,,,,12/4/2026,,
 Jeremiah Patterson,WR,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189901,0,0.6,0,3,,,,,,,,,,,,,,,,12/4/2026,,
-Dorian Patterson,WR,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189903,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
+Dorian Patterson,WR,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189903,0,0.6,0,3,,,,,,,,,,,,,,,,12/4/2026,Q,
 Dylan Vokal,WR,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189905,0,0.6,0,3,,,,,,,,,,,,,,,,12/4/2026,,
 Trey Moore,WR,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189906,0,0.6,0,3,,,,,,,,,,,,,,,,12/4/2026,,
 Joey Olsen,WR,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),1000,45189907,0,0.6,0,3,,,,,,,,,,,,,,,,12/4/2026,,
