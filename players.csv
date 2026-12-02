@@ -30,7 +30,7 @@ Caden Creel,QB,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",8000,
 Deshawn Purdie,CPT,LIB,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 6:00PM (JACST @ LIB),15900,45189631,17,20.68,1.07,47.7,0.5,20,,160.5,,,,18.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Recent
 Maddux Madsen,QB,BSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",7800,45172882,20.34,20.64,2.61,23.4,1.5,8.5,,205,,,23.5,20,,n/a,SDSU @ BSU,San Diego St @ Boise St,Albertsons Stadium,outdoor,CBS/Paramount+,12/4/2026,,Breaking
 Maddux Madsen,QB,BSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",7800,45188900,20.34,20.64,2.61,23.4,1.5,8.5,,205,,,23.5,20,,n/a,SDSU @ BSU,San Diego St @ Boise St,Albertsons Stadium,outdoor,CBS/Paramount+,12/4/2026,,Breaking
-Darian Mensah,QB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",9000,45173494,19.06,19.85,2.12,27,1.5,7,,236.5,,,37.5,20,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
+Darian Mensah,QB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",9000,45173494,19.06,19.85,2.12,27,1.5,7,,241.5,,,37.5,20,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
 J'Koby Williams,RB,TTU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 8:00PM (TTU @ UTAH),10400,45189712,17.85,19.72,1.72,31.2,,52,9.5,,,,,15.5,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
 Kiefer Sibley,RB,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),9000,45189856,17.99,19.61,2,27,,61.5,,,,,,,,n/a,NDSU @ UNM,N. Dakota St @ New Mexico,University Stadium (NM),outdoor,FOX,12/4/2026,,Recent
 Messiah Burch,RB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6900,45173717,19.24,19.47,2.79,20.7,,90.5,,,,,,14.5,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Recent
@@ -89,7 +89,7 @@ Wayshawn Parker,RB,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",70
 Wayshawn Parker,RB,UTAH,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",7000,45189008,14.2,15.42,2.03,21,,19.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Recent
 Cooper Barkate,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6900,45174090,14.32,15.34,2.08,20.7,,,39.5,,,,,12,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,Breaking
 Blake Baker,QB,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5700,45172900,15.03,15.28,2.64,17.1,1,7.5,,142,,,,15,,n/a,LT @ GASO,LA Tech @ GA Southern,Allen E. Paulson Stadium,outdoor,ESPN,12/4/2026,,
-Arch Manning,QB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7200,45173517,14.48,15.2,2.01,21.6,0.5,11.5,,172,,,29.5,15.5,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
+Arch Manning,QB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",7200,45173517,14.48,15.2,2.01,21.6,0.5,11.5,,172,,,27.5,15.5,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
 Makai Jackson,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6300,45173212,14.33,15.15,2.27,18.9,,,39.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,P,Breaking
 Jackson Williams,WR,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",6100,45173215,14.34,14.98,2.35,18.3,,,43,,,,,11,,n/a,NDSU @ UNM,N. Dakota St @ New Mexico,University Stadium (NM),outdoor,FOX,12/4/2026,,
 Jackson Williams,WR,NDSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",6100,45189104,14.34,14.98,2.35,18.3,,,43,,,,,11,,n/a,NDSU @ UNM,N. Dakota St @ New Mexico,University Stadium (NM),outdoor,FOX,12/4/2026,,
@@ -146,7 +146,7 @@ Deondre Johnson,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5
 Troy Omeire,WR,UNM,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45173533,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
 Troy Omeire,WR,UNM,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3000,45188839,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
 DJ Scott,RB,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),8000,45189858,9.59,11.9,1.2,24,,35.5,4.5,,,,,,,n/a,NDSU @ UNM,N. Dakota St @ New Mexico,University Stadium (NM),outdoor,FOX,12/4/2026,,
-Jason Wright,QB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5500,45173556,11.37,11.89,2.07,16.5,0.5,9.5,,128,,,19.5,12.5,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Recent
+Jason Wright,QB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5500,45173556,11.37,11.89,2.07,16.5,0.5,14.5,,128,,,19.5,12.5,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Recent
 Toa Fa'avae,QB,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),7600,45189859,9.11,11.85,1.2,22.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Cade Keith,WR,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),6600,45189861,10.2,11.73,1.55,19.8,,,27,,,,,8.5,,n/a,NDSU @ UNM,N. Dakota St @ New Mexico,University Stadium (NM),outdoor,FOX,12/4/2026,,
 Ty Clark III,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173873,11.57,11.66,2.89,12,,,,,,,,,,,,,,,,12/5/2026,,
@@ -187,7 +187,7 @@ Troy Omeire,WR,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdow
 DJ Scott,RB,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5500,45173011,9.59,10.7,1.74,16.5,,35.5,4.5,,,,,,,n/a,NDSU @ UNM,N. Dakota St @ New Mexico,University Stadium (NM),outdoor,FOX,12/4/2026,,
 DJ Scott,RB,NDSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",5500,45188984,9.59,10.7,1.74,16.5,,35.5,4.5,,,,,,,n/a,NDSU @ UNM,N. Dakota St @ New Mexico,University Stadium (NM),outdoor,FOX,12/4/2026,,
 Deuce Lawrence,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5900,45173741,9.51,10.66,1.61,17.7,,45,8.5,,,,,11.5,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
-Jack Foley,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5600,45174130,9.48,10.65,1.69,16.8,,,30,,,,,7.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Jack Foley,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5600,45174130,9.48,10.65,1.69,16.8,,,27.5,,,,,7.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jalen Likely,CPT,JACST,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 6:00PM (JACST @ LIB),10800,45189637,5.81,10.6,0.54,32.4,,17,,,,,,,,n/a,JSU @ LIB,Jax State @ Liberty,Williams Stadium (VA),outdoor,CBS Sports,12/4/2026,,
 Craig Dandridge,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45174140,9.48,10.5,1.79,15.9,,,30.5,,,,,9.5,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,Breaking
 Rayshun Hurt,RB,LT,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5000,45173023,9.26,10.41,1.85,15,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
@@ -350,8 +350,8 @@ Nyeoti Punni,CPT,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Show
 Chris Kiel,CPT,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),4200,45189966,4.69,6.27,1.12,12.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Ricky Johnson,WR,UTAH,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3700,45173308,5.05,6.14,1.37,11.1,,,4.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
 Ricky Johnson,WR,UTAH,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3700,45189090,5.05,6.14,1.37,11.1,,,4.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
-Shazz Preston,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174239,5.18,6.14,1.48,10.5,,,10.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Shazz Preston,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3500,45191797,5.18,6.14,1.48,10.5,,,10.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Shazz Preston,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174239,5.18,6.14,1.48,10.5,,,10.5,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Shazz Preston,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3500,45191797,5.18,6.14,1.48,10.5,,,10.5,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Michael Terry III,RB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4300,45173809,4.61,6.1,1.07,12.9,,27.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Darius Cannon,WR,JACST,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4000,45173287,4.77,6.07,1.19,12,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Bryce Randolph,WR,LIB,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,45174092,0,0,0,0,,,,,,,,0,,,,,,,,12/4/2026,OUT,
@@ -373,8 +373,8 @@ Cameron Mathews,RB,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Sho
 Ricky Johnson,WR,UTAH,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 8:00PM (TTU @ UTAH),3000,45189739,5.05,5.76,1.68,9,,,4.5,,,,,,,n/a,TTU @ UTAH,Texas Tech @ Utah,AT&T Stadium,retractable_dome,ABC,12/4/2026,,
 Thomas Blackshear,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174685,4.94,5.75,1.65,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jordan Lyle,RB,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4100,45173830,4.05,5.7,0.99,12.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Brock Schott,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3400,45174288,4.69,5.68,1.38,10.2,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Brock Schott,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3400,45191948,4.69,5.68,1.38,10.2,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brock Schott,WR,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3400,45174288,4.69,5.68,1.38,10.2,,,9.5,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Brock Schott,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3400,45191948,4.69,5.68,1.38,10.2,,,9.5,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Chris Kiel,WR,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3200,45173359,4.69,5.67,1.47,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Chris Kiel,WR,NDSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",3200,45189242,4.69,5.67,1.47,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Somourian Wingo,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3200,45174326,4.68,5.66,1.46,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
