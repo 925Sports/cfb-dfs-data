@@ -156,7 +156,7 @@ Jayden Denegal,QB,SDSU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",5000,4
 Talyn Taylor,WR,UGA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),8800,45192433,10.55,13.09,1.2,26.4,,,32,,,,,6,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,Breaking
 Connor Walendzak,RB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6200,45173732,12.17,13.07,1.96,18.6,,63.5,9.5,,,,,9,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
 Emmett Mosley V,CPT,TEX,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),9300,45192525,10.22,13.05,1.1,27.9,,,45.5,,,,,5.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Chance Morrow,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6100,45174120,11.92,12.94,1.95,18.3,,,34,,,,,5.5,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Recent
+Chance Morrow,WR,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6100,45174120,11.92,12.94,1.95,18.3,,,19.5,,,,,5.5,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,Recent
 Terrance Carter Jr.,CPT,TTU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 8:00PM (TTU @ UTAH),8700,45189799,10.28,12.81,1.18,26.1,,,36.5,,,,,9,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Craig Dandridge,CPT,UGA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),9900,45192524,9.42,12.67,0.95,29.7,,,30.5,,,,,5.5,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,Breaking
 Jaylon Hawkins,WR,SDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",5400,45173230,11.8,12.59,2.18,16.2,,,44.5,,,,,,,n/a,SDSU @ BSU,San Diego St @ Boise St,Albertsons Stadium,outdoor,CBS/Paramount+,12/4/2026,,
@@ -896,7 +896,7 @@ Kirk Francis,QB,TTU,Night,12/4/2026,"Night Night 12/4 8:00PM, 3 Games",4500,4518
 James McNeil Jr.,RB,BUFF,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173851,0.87,3.09,0.22,12,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Logan Conklin,WR,NDSU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),2200,45189884,2.2,3.08,1,6.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
 Matt Ludwig,CPT,TTU,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 8:00PM (TTU @ UTAH),2100,45189817,2.27,3.08,1.08,6.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Kam Shanks,CPT,WAKE,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),5100,45192235,0,3.06,0,15.3,,,4.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Kam Shanks,CPT,WAKE,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),5100,45192235,0,3.06,0,15.3,,,13,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Ethan Barbour,CPT,UGA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),3900,45192554,0.9,3.06,0.23,11.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Sean Cuono,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1000,45192328,3.06,3.05,3.06,3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Braylon Toliver,RB,NDSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",4000,45173194,0.77,3.02,0.19,12,,,,,,,,,,,,,,,,12/4/2026,,
@@ -1197,11 +1197,11 @@ Zay Hilliard,WR,GSU,Friday,12/4/2026,"Friday Friday 12/4 6:00PM, 5 Games",3000,4
 Harry Lodge,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191783,0.42,2.14,0.14,9,,,,,,,,,,,,,,,,12/5/2026,,
 Jalen Saint Paul,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191922,0.42,2.14,0.14,9,,,,,,,,,,,,,,,,12/5/2026,,
 Deshaun Buchanan,CPT,UNM,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 9:00PM (NDSU @ UNM),2100,45189973,1.08,2.12,0.51,6.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Kam Shanks,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174229,0,2.1,0,10.5,,,4.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Kam Shanks,WR,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3500,45174229,0,2.1,0,10.5,,,13,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Daylan McCutcheon,WR,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174748,0.36,2.09,0.12,9,,,,,,,,,,,,,,,,12/5/2026,,
 Kaliq Lockett,CPT,TEX,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),1500,45192577,1.48,2.09,0.99,4.5,,,,,,,,,,,,,,,,12/5/2026,,
 Steve Chavez-Soto,CPT,UTAH,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 8:00PM (TTU @ UTAH),2700,45189815,0.55,2.06,0.2,8.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,
-Kam Shanks,WR,WAKE,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),3400,45192153,0,2.04,0,10.2,,,4.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Kam Shanks,WR,WAKE,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),3400,45192153,0,2.04,0,10.2,,,13,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jon Monteiro,CPT,LIB,Showdown Captain Mode,12/4/2026,Showdown Captain Mode Showdown Captain Mode 12/4 6:00PM (JACST @ LIB),1500,45189681,1.41,2.03,0.94,4.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/4/2026,,Recent
 Girard Pringle Jr.,CPT,MIA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),2100,45192244,0.95,2.02,0.45,6.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Sterling Berkhalter,CPT,TEX,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),1500,45192569,1.38,2.01,0.92,4.5,,,,,,,,,,,,,,,,12/5/2026,,
