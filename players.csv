@@ -1,105 +1,105 @@
 Player Name,Position,Team,Slate Type,Date,Role,Salary,Draftable ID,Projected FP,Combined FP,Value,Implied FP,Passing TDs,Rushing Yards,Receiving Yards,Passing Yards,Rush+Rec Yards,Anytime TD,Passing Attempts,Fantasy Score,Headshot URL,Game Start Time,Match Title (Underdog),Game Short Title (Underdog),Venue Name (Underdog),Venue Type (Underdog),Broadcasts (Underdog),Game Start Time (DRAFTTABLE),Injury Status,News Flag
 Jackson Gutierrez,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),18000,45229297,28.69,33.75,1.59,54,,,,,,,,,,,,,,,,12/12/2026,,
 Jackson Gutierrez,QB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),12000,45229173,28.69,30.15,2.39,36,,,,,,,,,,,,,,,,12/12/2026,,
-Charlie Becker,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),16500,45192359,24.81,28.76,1.5,49.5,,,71.5,,,,,14.025,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
+Charlie Becker,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),16500,45192359,24.94,28.87,1.51,49.5,,,71.5,,,,,14.025,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
 Cale Hellums,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),16800,45229298,21.06,26.93,1.25,50.4,,,,,,,,,,,,,,,,12/12/2026,,Recent
-Charlie Becker,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),11000,45192288,24.81,26.12,2.26,33,,,71.5,,,,,14.025,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
-Charlie Becker,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",8100,45191901,24.81,24.73,3.06,24.3,,,71.5,,,,,14.025,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
+Charlie Becker,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),11000,45192288,24.94,26.23,2.27,33,,,71.5,,,,,14.025,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Charlie Becker,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",8100,45191901,24.94,24.84,3.08,24.3,,,71.5,,,,,14.025,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
 Cale Hellums,QB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),11200,45229174,21.06,23.57,1.88,33.6,,,,,,,,,,,,,,,,12/12/2026,,Recent
 Chris Jimerson Jr.,QB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4500,45191983,24.3,22.14,5.4,13.5,,,,,,,,,,,,,,,,12/5/2026,,
 Michael Barrow,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),12600,45229302,18.08,22.02,1.44,37.8,,,,,,,,,,,,,,,,12/12/2026,,
-Nick Marsh,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),13800,45192363,17.69,21.48,1.28,41.4,,,45.5,,,,,9.675,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Nick Marsh,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),13800,45192363,17.44,21.28,1.26,41.4,,,45.5,,,,,9.675,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Jahiem White,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",7500,45191821,20.01,20.46,2.67,22.5,,68,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Godspower Nwawuihe,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),13200,45229301,15.3,20.16,1.16,39.6,,,,,,,,,,,,,,,,12/12/2026,,Recent
-Jahiem White,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",7500,45191821,19.33,19.9,2.58,22.5,,68,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Michael Barrow,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),8400,45229178,18.08,19.5,2.15,25.2,,,,,,,,,,,,,,,,12/12/2026,,
-Nick Marsh,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9200,45192292,17.69,19.27,1.92,27.6,,,45.5,,,,,9.675,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
-Wayne Knight,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),15600,45192361,14.47,19,0.93,46.8,,27,10,,,,,5.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Josh Hoover,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),15900,45192360,15.49,18.71,0.97,47.7,0.5,5.5,,190,,,27.5,14.325,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Nick Marsh,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9200,45192292,17.44,19.07,1.9,27.6,,,45.5,,,,,9.675,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Wayne Knight,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),15600,45192361,14.55,19.06,0.93,46.8,,25,12.5,,,,,5.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Josh Hoover,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),15900,45192360,15.57,18.78,0.98,47.7,0.5,5.5,,191.5,,,27.5,14.325,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
 Nico Iamaleava,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9000,45192369,16.61,18.69,1.85,27,,,,,,,,,,,,,,,,12/5/2026,,
-Nick Marsh,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6600,45191890,17.69,18.03,2.68,19.8,,,45.5,,,,,9.675,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Nick Marsh,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6600,45191890,17.44,17.82,2.64,19.8,,,45.5,,,,,9.675,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
 Godspower Nwawuihe,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),8800,45229177,15.3,17.52,1.74,26.4,,,,,,,,,,,,,,,,12/12/2026,,Recent
-Josh Hoover,QB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),10600,45192289,15.49,17.12,1.46,31.8,0.5,5.5,,190,,,27.5,14.325,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Josh Hoover,QB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),10600,45192289,15.57,17.19,1.47,31.8,0.5,5.5,,191.5,,,27.5,14.325,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
 Nico Iamaleava,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6000,45192298,16.61,16.89,2.77,18,,,,,,,,,,,,,,,,12/5/2026,,
-Wayne Knight,RB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),10400,45192290,14.47,16.81,1.39,31.2,,27,10,,,,,5.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Wayne Knight,RB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),10400,45192290,14.55,16.88,1.4,31.2,,25,12.5,,,,,5.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Owen McCown,QB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6100,45191792,16.39,16.62,2.69,18.3,0.5,6,,179,,,23.5,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
 A'Marion Peterson,RB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5500,45191818,16.27,16.32,2.96,16.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,Q,
-Will Henderson III,RB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6100,45191934,15.71,16.18,2.58,18.3,,75.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
-Josh Hoover,QB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",7000,45191767,15.49,16.04,2.21,21,0.5,5.5,,190,,,27.5,14.325,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Will Henderson III,RB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6100,45191934,15.82,16.21,2.59,18.3,,75.5,10.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
+Josh Hoover,QB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",7000,45191767,15.57,16.11,2.22,21,0.5,5.5,,191.5,,,27.5,14.325,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
 Nico Iamaleava,QB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4500,45191840,16.61,15.99,3.69,13.5,,,,,,,,,,,,,,,,12/5/2026,,
-Owen McCown,QB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6100,45191792,15.49,15.82,2.54,18.3,0.5,7.5,,183,,,23.5,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
-Wayne Knight,RB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",7700,45191780,14.47,15.68,1.88,23.1,,27,10,,,,,5.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Turbo Richard,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),12600,45192364,10.28,15.24,0.82,37.8,,33.5,,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
-Semaj Morgan,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),10800,45192366,11.12,14.52,1.03,32.4,,,33,,,,,6,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Justin Stevenson,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6500,45191837,13.12,14.27,2.02,19.5,,,40,,,,,,,n/a,UNT @ UTSA,N. Texas @ UTSA,Alamodome,dome,ABC,12/5/2026,,
-Tayven Jackson,QB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6500,45191772,12.84,13.77,1.98,19.5,0.5,,,161.5,,,25.5,,,n/a,UNT @ UTSA,N. Texas @ UTSA,Alamodome,dome,ABC,12/5/2026,,
-Ty Dieffenbach,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),12000,45192365,10.43,13.49,0.87,36,0.5,,,144,,,29.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Wayne Knight,RB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",7700,45191780,14.55,15.75,1.89,23.1,,25,12.5,,,,,5.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Turbo Richard,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),12600,45192364,10.36,15.3,0.82,37.8,,33.5,,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Semaj Morgan,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),10800,45192366,11.18,14.57,1.03,32.4,,,33,,,,,6,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Tayven Jackson,QB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6500,45191772,13.47,14.31,2.07,19.5,0.5,,,174,,,25.5,,,n/a,UNT @ UTSA,N. Texas @ UTSA,Alamodome,dome,ABC,12/5/2026,,
+Justin Stevenson,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6500,45191837,13.11,14.26,2.02,19.5,,,42.5,,,,,,,n/a,UNT @ UTSA,N. Texas @ UTSA,Alamodome,dome,ABC,12/5/2026,,
 Samari Howard,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),11700,45229303,8,13.42,0.68,35.1,,,,,,,,,,,,,,,,12/12/2026,,
-Turbo Richard,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8400,45192293,10.28,12.97,1.22,25.2,,33.5,,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
-Semaj Morgan,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),7200,45192295,11.12,12.79,1.54,21.6,,,33,,,,,6,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Ty Dieffenbach,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),12000,45192365,10.32,13.4,0.86,36,0.5,,,132,,,29.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Lee Beebe Jr.,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9600,45192368,9.75,13.18,1.02,28.8,,53.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
+Turbo Richard,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8400,45192293,10.36,13.03,1.23,25.2,,33.5,,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+David Amador II,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4300,45191831,0,0,0,0,,,46.5,,,,,0,,n/a,UNT @ UTSA,N. Texas @ UTSA,Alamodome,dome,ABC,12/5/2026,OUT,Breaking
+Semaj Morgan,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),7200,45192295,11.18,12.84,1.55,21.6,,,33,,,,,6,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Mikey Matthews,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191842,13.37,12.5,4.46,9,,,,,,,,,,,,,,,,12/5/2026,,
-David Amador II,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4300,45191831,0,0,0,0,,,46.5,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,OUT,Breaking
 Corri Milliner,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4500,45191854,12.09,12.37,2.69,13.5,,,,,,,,,,,,,,,,12/5/2026,,
-Aidan Mizell,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),7800,45192376,10.16,12.28,1.3,23.4,,,17,,,,,6.5,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Lee Beebe Jr.,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9600,45192368,8.43,12.1,0.88,28.8,,53.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
-Ty Dieffenbach,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8000,45192294,10.43,12.05,1.3,24,0.5,,,144,,,29.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Semaj Morgan,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5000,45191826,11.12,11.74,2.22,15,,,33,,,,,6,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Aidan Mizell,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),7800,45192376,10.22,12.33,1.31,23.4,,,17,,,,,6.5,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Ty Dieffenbach,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8000,45192294,10.32,11.96,1.29,24,0.5,,,132,,,29.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Semaj Morgan,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5000,45191826,11.18,11.79,2.24,15,,,33,,,,,6,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Mikey Matthews,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1500,45192397,13.37,11.6,8.91,4.5,,,,,,,,,,,,,,,,12/5/2026,,
-Turbo Richard,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5700,45191925,10.28,11.51,1.8,17.1,,33.5,,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Turbo Richard,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5700,45191925,10.36,11.58,1.82,17.1,,33.5,,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
+Lee Beebe Jr.,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6400,45192297,9.75,11.45,1.52,19.2,,53.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
 Kyle Koch,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3700,45191904,11.45,11.38,3.1,11.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Mikey Matthews,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1000,45192326,13.37,11.3,13.37,3,,,,,,,,,,,,,,,,12/5/2026,,
 Samari Howard,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7800,45229179,8,11.08,1.03,23.4,,,,,,,,,,,,,,,,12/12/2026,,
-Ty Dieffenbach,QB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5300,45191824,10.43,11.08,1.97,15.9,0.5,,,144,,,29.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Aidan Mizell,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5200,45192305,10.16,11.03,1.95,15.6,,,17,,,,,6.5,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Aidan Mizell,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5200,45192305,10.22,11.08,1.96,15.6,,,17,,,,,6.5,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Ty Dieffenbach,QB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5300,45191824,10.32,10.99,1.95,15.9,0.5,,,132,,,29.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Braxton Woodson,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),15000,45229299,2.36,10.89,0.16,45,,,,,,,,,,,,,,,,12/12/2026,,
-Mekhi Anderson,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4600,45191928,10.13,10.71,2.2,13.8,,2.5,19.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Aidan Mizell,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4200,45191815,10.16,10.55,2.42,12.6,,,17,,,,,6.5,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Lee Beebe Jr.,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6400,45192297,8.43,10.37,1.32,19.2,,53.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
+Mekhi Anderson,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4600,45191928,10.1,10.77,2.2,13.8,,,19.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,Q,
+Lee Beebe Jr.,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5000,45191806,9.75,10.69,1.95,15,,53.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
+Aidan Mizell,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4200,45191815,10.22,10.6,2.43,12.6,,,17,,,,,6.5,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Truman Brasfield,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),8100,45229319,6.85,10.34,0.85,24.3,,,,,,,,,,,,,,,,12/12/2026,,
 Bryson Luter,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),14400,45229300,2.05,10.28,0.14,43.2,,,,,,,,,,,,,,,,12/12/2026,,Recent
 Keenan Jackson Jr.,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45192043,9.54,10.03,2.38,12,,,,,,,,,,,,,,,,12/5/2026,,
 Vic Listorti,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),10800,45229304,4.04,9.71,0.37,32.4,,,,,,,,,,,,,,,,12/12/2026,,
 Grant Wilson,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),14100,45192362,1.45,9.62,0.1,42.3,,,,,,,,,,,,,,,,12/5/2026,,
-Lee Beebe Jr.,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5000,45191806,8.43,9.61,1.69,15,,53.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
-Anthony Woods,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8400,45192375,5.77,9.26,0.69,25.2,,4.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-DJ Allen Jr.,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3300,45191769,0,0,0,0,,,,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,OUT,
+Anthony Woods,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8400,45192375,5.84,9.32,0.7,25.2,,4.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+DJ Allen Jr.,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3300,45191769,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,Breaking
 Jordan Collins,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),8700,45229318,4.81,9.07,0.55,26.1,,,,,,,,,,,,,,,,12/12/2026,,
-Brandon High Jr.,RB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4200,45191756,7.89,8.74,1.88,12.6,,,,,,0.5,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Truman Brasfield,WR,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),5400,45229195,6.85,8.72,1.27,16.2,,,,,,,,,,,,,,,,12/12/2026,,
+Brandon High Jr.,RB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4200,45191756,7.89,8.64,1.88,12.6,,9.5,,,,0.5,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Khobie Martin,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),7500,45192377,5.04,8.53,0.67,22.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Zach Mundell,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),10200,45229305,2.77,8.34,0.27,30.6,,,,,,,,,,,,,,,,12/12/2026,,
 Charles Robinson,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),9300,45229306,3.08,8.04,0.33,27.9,,,,,,,,,,,,,,,,12/12/2026,,
-Brendon Haygood,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4600,45191942,6.76,8.03,1.47,13.8,,,,,,0.5,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brendon Haygood,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4600,45191942,6.76,8.03,1.47,13.8,,19.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Davion Chandler,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4800,45192388,6.41,8.01,1.34,14.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+AJ Wilson,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3600,45191803,7.32,7.95,2.03,10.8,,,27.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
 Braxton Woodson,QB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),10000,45229175,2.36,7.89,0.24,30,,,,,,,,,,,,,,,,12/12/2026,,
-Shazz Preston,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6000,45192380,5.57,7.81,0.93,18,,,11,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Anthony Woods,RB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5600,45192304,5.77,7.75,1.03,16.8,,4.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Max Reese,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3700,45191774,6.92,7.67,1.87,11.1,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-AJ Wilson,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3600,45191803,6.91,7.61,1.92,10.8,,,19.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
+Shazz Preston,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6000,45192380,5.59,7.83,0.93,18,,,11,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Anthony Woods,RB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5600,45192304,5.84,7.81,1.04,16.8,,4.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Max Reese,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3700,45191774,6.89,7.65,1.86,11.1,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Vic Listorti,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7200,45229180,4.04,7.55,0.56,21.6,,,,,,,,,,,,,,,,12/12/2026,,
 Bryson Luter,QB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),9600,45229176,2.05,7.4,0.21,28.8,,,,,,,,,,,,,,,,12/12/2026,,Recent
+Brandon Young Jr.,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3400,45191895,6.74,7.36,1.98,10.2,,,22.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jordan Collins,WR,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),5800,45229194,4.81,7.33,0.83,17.4,,,,,,,,,,,,,,,,12/12/2026,,
-Brian Rowe Jr.,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6600,45192379,4.53,7.28,0.69,19.8,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Anthony Woods,RB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4700,45191786,5.77,7.27,1.23,14.1,,4.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Anthony Woods,RB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4700,45191786,5.84,7.33,1.24,14.1,,4.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brian Rowe Jr.,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6600,45192379,4.42,7.18,0.67,19.8,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Adarion Nettles,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45192080,5.98,7.18,1.49,12,,,,,,,,,,,,,,,,12/5/2026,,
 Davion Chandler,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3400,45191951,6.41,7.17,1.89,10.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Brandon Young Jr.,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3400,45191895,6.49,7.16,1.91,10.2,,,22.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Davion Chandler,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),3200,45192317,6.41,7.05,2,9.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Khobie Martin,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5000,45192306,5.04,7.03,1.01,15,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Carson Smith,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),6900,45229331,3.6,7.02,0.52,20.7,,,,,,,,,,,,,,,,12/12/2026,,
 Grant Wilson,QB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9400,45192291,1.45,6.8,0.15,28.2,,,,,,,,,,,,,,,,12/5/2026,,
-Shazz Preston,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4000,45192309,5.57,6.73,1.39,12,,,11,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Shazz Preston,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4000,45192309,5.59,6.75,1.4,12,,,11,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Khobie Martin,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4300,45191898,5.04,6.61,1.17,12.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Madden Iamaleava,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),10200,45192367,0.59,6.59,0.06,30.6,,,,,,,,,,,,,,,,12/5/2026,,
 Jake Rendina,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),6300,45229332,3.38,6.48,0.54,18.9,,,,,,,,,,,,,,,,12/12/2026,,
-Shazz Preston,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3500,45191797,5.57,6.46,1.59,10.5,,,11,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Shazz Preston,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3500,45191797,5.59,6.48,1.6,10.5,,,11,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Brady Anderson,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),4800,45229334,4.31,6.32,0.9,14.4,,,,,,,,,,,,,,,,12/12/2026,,
 Zach Mundell,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),6800,45229181,2.77,6.3,0.41,20.4,,,,,,,,,,,,,,,,12/12/2026,,
 Charles Robinson,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),6200,45229182,3.08,6.18,0.5,18.6,,,,,,,,,,,,,,,,12/12/2026,,
-Brian Rowe Jr.,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4400,45192308,4.53,6.09,1.03,13.2,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Jaivian Thomas,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6900,45192378,2.57,5.83,0.37,20.7,,12,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brian Rowe Jr.,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4400,45192308,4.42,6,1,13.2,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Jaivian Thomas,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6900,45192378,2.63,5.88,0.38,20.7,,12,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brock Schott,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4200,45192389,4.28,5.78,1.02,12.6,,,8.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Carson Smith,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),4600,45229207,3.6,5.64,0.78,13.8,,,,,,,,,,,,,,,,12/12/2026,,
 James Tyre,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5400,45191875,3,5.64,0.56,16.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Brian Rowe Jr.,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3500,45191939,4.53,5.6,1.29,10.5,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Brock Schott,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4200,45192389,4.02,5.57,0.96,12.6,,,8.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brian Rowe Jr.,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3500,45191939,4.42,5.51,1.26,10.5,,,17.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Tyler Cherry,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9000,45192370,0,5.4,0,27,,,,,,,,,,,,,,,,12/5/2026,,
 DJ Bordeaux,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9000,45192371,0,5.4,0,27,,,,,,,,,,,,,,,,12/5/2026,,
 Colton Gumino,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),9000,45192372,0,5.4,0,27,,,,,,,,,,,,,,,,12/5/2026,,
@@ -117,19 +117,19 @@ Andrew Heidel,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Sh
 Michael Dove,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),9000,45229316,0,5.4,0,27,,,,,,,,,,,,,,,,12/12/2026,,
 Santiago Fernandez,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),9000,45229317,0,5.4,0,27,,,,,,,,,,,,,,,,12/12/2026,,
 Brady Anderson,WR,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),3200,45229210,4.31,5.36,1.35,9.6,,,,,,,,,,,,,,,,12/12/2026,,
+Brock Schott,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3400,45191948,4.28,5.35,1.26,10.2,,,8.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jake Rendina,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),4200,45229208,3.38,5.22,0.8,12.6,,,,,,,,,,,,,,,,12/12/2026,,
 Grant Wilson,QB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",6700,45191759,1.45,5.18,0.22,20.1,,,,,,,,,,,,,,,,12/5/2026,,
-Brock Schott,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3400,45191948,4.02,5.13,1.18,10.2,,,8.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Baron Tipton,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3300,45191910,3.85,4.93,1.17,9.9,,,9,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Landon Ellis,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),3900,45192390,3.43,4.92,0.88,11.7,,,12.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brock Schott,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2800,45192318,4.28,5.02,1.53,8.4,,,8.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Landon Ellis,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),3900,45192390,3.5,4.98,0.9,11.7,,,12.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Baron Tipton,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3300,45191910,3.87,4.96,1.17,9.9,,,9,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Sean Cuono,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45191961,3.06,4.85,0.77,12,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jayreon Campbell,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45192058,3.06,4.85,0.77,12,,,,,,,,,,,,,,,,12/5/2026,,
-Brock Schott,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2800,45192318,4.02,4.81,1.44,8.4,,,8.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Josiah Martin,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3400,45191887,3.37,4.74,0.99,10.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Dalton Carnes,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3100,45191812,3.62,4.64,1.17,9.3,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Jaivian Thomas,RB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4600,45192307,2.57,4.59,0.56,13.8,,12,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Landon Ellis,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3300,45191878,3.43,4.59,1.04,9.9,,,12.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Landon Ellis,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3300,45191878,3.5,4.65,1.06,9.9,,,12.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Jaivian Thomas,RB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),4600,45192307,2.63,4.64,0.57,13.8,,12,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Madden Iamaleava,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6800,45192296,0.59,4.55,0.09,20.4,,,,,,,,,,,,,,,,12/5/2026,,
+Dalton Carnes,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3100,45191812,3.5,4.54,1.13,9.3,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Jake Hulstein,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7500,45229320,0,4.5,0,22.5,,,,,,,,,,,,,,,,12/12/2026,,
 Bryson Hosea,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7500,45229321,0,4.5,0,22.5,,,,,,,,,,,,,,,,12/12/2026,,
 Joey Scardina,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7500,45229322,0,4.5,0,22.5,,,,,,,,,,,,,,,,12/12/2026,,
@@ -137,20 +137,20 @@ Cole Bowers,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Show
 Dawson Jones,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7500,45229324,0,4.5,0,22.5,,,,,,,,,,,,,,,,12/12/2026,,
 Luca Guerra,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7500,45229325,0,4.5,0,22.5,,,,,,,,,,,,,,,,12/12/2026,,
 Noah Fox-Flores,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45192005,3.36,4.49,1.12,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Jaivian Thomas,RB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4100,45191860,2.63,4.37,0.64,12.3,,12,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Trevor Gibbs,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45192061,3.21,4.37,1.07,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Justin Welch,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7200,45229326,0,4.32,0,21.6,,,,,,,,,,,,,,,,12/12/2026,,
 Lance Gossett,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7200,45229327,0,4.32,0,21.6,,,,,,,,,,,,,,,,12/12/2026,,
 Nolan Bartley,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7200,45229328,0,4.32,0,21.6,,,,,,,,,,,,,,,,12/12/2026,,
 Cooper Welch,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7200,45229329,0,4.32,0,21.6,,,,,,,,,,,,,,,,12/12/2026,,
 Archie Esh,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7200,45229330,0,4.32,0,21.6,,,,,,,,,,,,,,,,12/12/2026,,
-Jaivian Thomas,RB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4100,45191860,2.57,4.32,0.63,12.3,,12,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Isaiah Butler-Tanner,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45192032,3.11,4.29,1.04,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Landon Ellis,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2600,45192319,3.43,4.22,1.32,7.8,,,12.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Tyler Morris,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191764,3.15,4.2,1.05,9,,,7.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Landon Ellis,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2600,45192319,3.5,4.27,1.35,7.8,,,12.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Tyler Morris,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191764,3.18,4.23,1.06,9,,,7.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 PJ MacFarlane,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45192118,3,4.2,1,9,,,,,,,,,,,,,,,,12/5/2026,,
 Landon Walker,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),5400,45229333,1.19,4.19,0.22,16.2,,,,,,,,,,,,,,,,12/12/2026,,
+Tyler Morris,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2400,45192394,3.18,3.9,1.33,7.2,,,7.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Luke Hutchison,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),2400,45229339,3.07,3.89,1.28,7.2,,,,,,,,,,,,,,,,12/12/2026,,
-Tyler Morris,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2400,45192394,3.15,3.88,1.31,7.2,,,7.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Leland Smith,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3100,45191845,2.5,3.86,0.81,9.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Tobi Olawole,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),2100,45229340,3.18,3.81,1.52,6.3,,,,,,,,,,,,,,,,12/12/2026,,
 Leland Smith,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),3000,45192392,2.5,3.8,0.83,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
@@ -158,8 +158,8 @@ TJ West,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191851
 Noah Fox-Flores,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1800,45192396,3.36,3.77,1.87,5.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Brec Long,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191994,2.45,3.76,0.82,9,,,,,,,,,,,,,,,,12/5/2026,,
 Jayreon Campbell,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2100,45192395,3.06,3.71,1.46,6.3,,,,,,,,,,,,,,,,12/5/2026,,
-Miles Campbell,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191761,2.35,3.68,0.78,9,,,,,,,,,,,,,,,,12/5/2026,,
-Brayden Loftin,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),3300,45192391,2.3,3.67,0.7,9.9,,,5.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brayden Loftin,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),3300,45192391,2.32,3.68,0.7,9.9,,,5.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Miles Campbell,WR,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191761,2.35,3.68,0.78,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Tyler Cherry,QB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6000,45192299,0,3.6,0,18,,,,,,,,,,,,,,,,12/5/2026,,
 DJ Bordeaux,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6000,45192300,0,3.6,0,18,,,,,,,,,,,,,,,,12/5/2026,,
 Colton Gumino,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6000,45192301,0,3.6,0,18,,,,,,,,,,,,,,,,12/5/2026,,
@@ -176,10 +176,10 @@ Jason Williams Jr.,QB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mod
 Andrew Heidel,QB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),6000,45229191,0,3.6,0,18,,,,,,,,,,,,,,,,12/12/2026,,
 Michael Dove,QB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),6000,45229192,0,3.6,0,18,,,,,,,,,,,,,,,,12/12/2026,,
 Santiago Fernandez,QB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),6000,45229193,0,3.6,0,18,,,,,,,,,,,,,,,,12/12/2026,,
-Brayden Loftin,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3100,45191794,2.3,3.56,0.74,9.3,,,5.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brayden Loftin,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3100,45191794,2.32,3.57,0.75,9.3,,,5.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Madden Iamaleava,QB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5000,45191937,0.59,3.47,0.12,15,,,,,,,,,,,,,,,,12/5/2026,,
+Tyler Morris,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1600,45192323,3.18,3.47,1.99,4.8,,,7.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Trevor Gibbs,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1500,45192402,3.21,3.47,2.14,4.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Tyler Morris,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1600,45192323,3.15,3.45,1.97,4.8,,,7.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Mark Wiepert,QB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5700,45192041,0,3.42,0,17.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Nico Radicic,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5700,45192381,0,3.42,0,17.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Paddy McAteer,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5700,45192382,0,3.42,0,17.1,,,,,,,,,,,,,,,,12/5/2026,,
@@ -192,6 +192,7 @@ Noah Fox-Flores,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Sh
 Tobi Olawole,WR,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1400,45229216,3.18,3.39,2.27,4.2,,,,,,,,,,,,,,,,12/12/2026,,
 Sean Cuono,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1500,45192399,3.06,3.35,2.04,4.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Nick Osho,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45191916,1.16,3.33,0.29,12,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Josh Phifer,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3100,45191857,1.99,3.31,0.64,9.3,,,3.5,,,,,,,12/30/1899,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Stroman Bridges,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1500,45229344,3.01,3.31,2.01,4.5,,,,,,,,,,,,,,,,12/12/2026,,
 PJ MacFarlane,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1500,45192419,3,3.3,2,4.5,,,,,,,,,,,,,,,,12/5/2026,,
 Jayreon Campbell,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1400,45192324,3.06,3.29,2.19,4.2,,,,,,,,,,,,,,,,12/5/2026,,
@@ -199,11 +200,11 @@ Mateen Bhaghani,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode S
 Mateo Orosco,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),5400,45192387,0,3.24,0,16.2,,,,,,,,,,,,,,,,12/5/2026,,
 Leland Smith,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2000,45192321,2.5,3.2,1.25,6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Troy Leigber,RB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45191863,0.96,3.17,0.24,12,,,,,,,,,,,,,,,,12/5/2026,,
-Josh Phifer,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3100,45191857,1.82,3.17,0.59,9.3,,,4.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Trevor Gibbs,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1000,45192331,3.21,3.17,3.21,3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Brandon Tennison,QB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4500,45191829,0.56,3.15,0.12,13.5,,,,,,,,,,,,,,,,12/5/2026,,
 Landon Walker,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),3600,45229209,1.19,3.11,0.33,10.8,,,,,,,,,,,,,,,,12/12/2026,,
-Brayden Loftin,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2200,45192320,2.3,3.07,1.05,6.6,,,5.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Brayden Loftin,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2200,45192320,2.32,3.09,1.05,6.6,,,5.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
+Josh Phifer,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2700,45192393,1.99,3.09,0.74,8.1,,,3.5,,,,,,,12/30/1899,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Isaiah Bryant,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),3600,45229336,1.11,3.05,0.31,10.8,,,,,,,,,,,,,,,,12/12/2026,,
 Sean Cuono,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1000,45192328,3.06,3.05,3.06,3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Stratton Fuller,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),3300,45229337,1.32,3.04,0.4,9.9,,,,,,,,,,,,,,,,12/12/2026,,
@@ -215,7 +216,6 @@ Cole Bowers,K,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdo
 Dawson Jones,K,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),5000,45229200,0,3,0,15,,,,,,,,,,,,,,,,12/12/2026,,
 Luca Guerra,K,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),5000,45229201,0,3,0,15,,,,,,,,,,,,,,,,12/12/2026,,
 PJ MacFarlane,WR,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1000,45192348,3,3,3,3,,,,,,,,,,,,,,,,12/5/2026,,
-Josh Phifer,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),2700,45192393,1.82,2.95,0.67,8.1,,,4.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Justin Welch,K,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),4800,45229202,0,2.88,0,14.4,,,,,,,,,,,,,,,,12/12/2026,,
 Lance Gossett,K,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),4800,45229203,0,2.88,0,14.4,,,,,,,,,,,,,,,,12/12/2026,,
 Nolan Bartley,K,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),4800,45229204,0,2.88,0,14.4,,,,,,,,,,,,,,,,12/12/2026,,
@@ -237,10 +237,10 @@ Lebron Bond,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,451919
 TJ Chukwurah,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191881,1.08,2.66,0.36,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Akeem Clark,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1500,45229401,2.18,2.64,1.45,4.5,,,,,,,,,,,,,,,,12/12/2026,,
 Jacob Williams,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),2600,45229211,1.33,2.63,0.51,7.8,,,,,,,,,,,,,,,,12/12/2026,,
+Josh Phifer,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1800,45192322,1.99,2.6,1.11,5.4,,,3.5,,,,,,,12/30/1899,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Joshua Guerin,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1500,45229342,2.09,2.57,1.39,4.5,,,,,,,,,,,,,,,,12/12/2026,,
 Jackson Wasserstrom,WR,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191848,0.9,2.52,0.3,9,,,,,,,,,,,,,,,,12/5/2026,,
 Shandon King,WR,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",3000,45191997,0.84,2.47,0.28,9,,,,,,,,,,,,,,,,12/5/2026,,
-Josh Phifer,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1800,45192322,1.82,2.46,1.01,5.4,,,4.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Bryson Donnell,RB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45191777,0,0,0,0,,,,,,,,0,,,,,,,,12/5/2026,OUT,
 Colin Page,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45191800,0,2.4,0,12,,,,,,,,,,,,,,,,12/5/2026,,
 Mason Culton,RB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45191834,0,2.4,0,12,,,,,,,,,,,,,,,,12/5/2026,,
