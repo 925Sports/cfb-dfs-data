@@ -1,8 +1,6 @@
 event_id,commence_time,home_team,away_team,spread_home,spread_away,total,ml_home,ml_away,n_books
-7343d0c535f8836e761813fdfa88c9f1,2026-12-05T17:08:10Z,Miami Hurricanes,Wake Forest Demon Deacons,-5.96,5.96,71.07,-339.8,234.67,15
-b068208fbe9e48086225135cd7490938,2026-12-05T17:12:00Z,Buffalo Bulls,Toledo Rockets,10.82,-10.82,28.5,501.73,-1009.4,15
-10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,-8.15,8.15,43.29,-345.14,271.19,21
-95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,-13.9,13.9,39.9,-676.38,474.57,21
-12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,-4.4,4.4,57.48,-202.52,167.0,21
-ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,-1.03,1.03,38.62,-118.29,-32.21,16
+10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,-22.32,22.32,49.4,-5641.88,1412.5,15
+95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,-14.1,14.1,40.57,-708.29,487.33,21
+12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,-4.3,4.3,57.9,-195.33,161.71,21
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,-1.03,1.03,38.56,-118.29,-32.21,16
 f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,-2.5,2.5,54.5,-137.0,114.0,1
