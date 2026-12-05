@@ -81,7 +81,7 @@ Emmett Mosley V,CPT,TEX,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Sh
 Connor Walendzak,RB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6200,45173732,11.89,12.83,1.92,18.6,,50.5,9.5,,,,,9,,n/a,TOL @ BUFF,Toledo @ Buffalo,Ford Field,dome,ESPN,12/5/2026,,
 Ryan Wingo,WR,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",6400,45174112,11.58,12.8,1.81,19.2,,,24.5,,,,,7.5,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,
 Turbo Richard,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8400,45192293,10.03,12.76,1.19,25.2,,41.5,,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
-Ty Dieffenbach,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),12000,45192365,9.47,12.65,0.79,36,0.5,,,142,,,27.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Ty Dieffenbach,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),12000,45192365,9.47,12.65,0.79,36,0.5,,,129.5,,,27.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Chauncey Bowens,RB,UGA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),6800,45192438,10.56,12.53,1.55,20.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Hollywood Smothers,RB,TEX,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173974,12.63,12.5,3.16,12,,,,,,,,,,,,,,,,12/5/2026,,
 Mikey Matthews,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3000,45174646,13.37,12.5,4.46,9,,,,,,,,,,,,,,,,12/5/2026,,
@@ -110,7 +110,7 @@ Turbo Richard,RB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games"
 Turbo Richard,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5700,45191925,10.03,11.3,1.76,17.1,,41.5,,,,,,,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,Recent
 Mikey Matthews,WR,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),1000,45192326,13.37,11.3,13.37,3,,,,,,,,,,,,,,,,12/5/2026,,
 Lee Beebe Jr.,RB,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),6400,45192297,9.52,11.26,1.49,19.2,,29.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
-Ty Dieffenbach,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8000,45192294,9.47,11.21,1.18,24,0.5,,,142,,,27.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Ty Dieffenbach,QB,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8000,45192294,9.47,11.21,1.18,24,0.5,,,129.5,,,27.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Semaj Morgan,WR,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5000,45174149,10.47,11.19,2.09,15,,,33,,,,,6,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Semaj Morgan,WR,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5000,45191826,10.47,11.19,2.09,15,,,33,,,,,6,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Dwight Phillips Jr.,CPT,UGA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),8700,45192534,7.37,11.12,0.85,26.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
@@ -130,10 +130,10 @@ Deuce Lawrence,RB,WAKE,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Gam
 Lee Beebe Jr.,RB,IU,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5000,45173770,9.52,10.51,1.9,15,,29.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
 Lee Beebe Jr.,RB,IU,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5000,45191806,9.52,10.51,1.9,15,,29.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
 Javian Mallory,RB,MIA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),6600,45192133,8.26,10.34,1.25,19.8,,18.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Recent
-Ty Dieffenbach,QB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45173560,9.47,10.24,1.79,15.9,0.5,,,142,,,27.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
-Ty Dieffenbach,QB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5300,45191824,9.47,10.24,1.79,15.9,0.5,,,142,,,27.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Ty Dieffenbach,QB,UCLA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45173560,9.47,10.24,1.79,15.9,0.5,,,129.5,,,27.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
+Ty Dieffenbach,QB,UCLA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",5300,45191824,9.47,10.24,1.79,15.9,0.5,,,129.5,,,27.5,8,,n/a,UCLA @ IND,UCLA @ Indiana,Lucas Oil Stadium,retractable_dome,FOX,12/5/2026,,
 Ty Clark III,CPT,WAKE,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),1500,45192249,11.57,10.16,7.72,4.5,,,,,,,,,,,,,,,,12/5/2026,,
-Elija Lofton,CPT,MIA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),6600,45192232,7.95,10.08,1.2,19.8,,,20,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
+Elija Lofton,CPT,MIA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),6600,45192232,7.95,10.08,1.2,19.8,,,18.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Craig Dandridge,WR,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5300,45174140,8.91,10.03,1.68,15.9,,,30.5,,,,,5.5,,n/a,TEX @ UGA,Texas @ Georgia,Mercedes-Benz Stadium,retractable_dome,ABC,12/5/2026,,Recent
 Keenan Jackson Jr.,RB,UNT,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45173998,9.54,10.03,2.38,12,,,,,,,,,,,,,,,,12/5/2026,,
 Keenan Jackson Jr.,RB,UNT,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4000,45192043,9.54,10.03,2.38,12,,,,,,,,,,,,,,,,12/5/2026,,
@@ -153,13 +153,13 @@ Bo Walker,CPT,UGA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown
 Dominick Barry,CPT,WAKE,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),4800,45192236,7.69,9.03,1.6,14.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Autavius Ison,RB,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4500,45173798,7.88,9,1.75,13.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Dwight Phillips Jr.,RB,UGA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",5100,45173765,7.37,8.96,1.45,15.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Elija Lofton,WR,MIA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),4400,45192150,7.95,8.9,1.81,13.2,,,20,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
+Elija Lofton,WR,MIA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),4400,45192150,7.95,8.9,1.81,13.2,,,18.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Daryl Barnett Jr.,WR,TOL,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",3600,45174219,8.49,8.86,2.36,10.8,,,19.5,,,,,5.5,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Ryan Puglisi,CPT,UGA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 4:00PM (TEX @ UGA),13500,45192517,0.94,8.85,0.07,40.5,,,,,,,,,,,,,,,,12/5/2026,,Recent
 Brandon High Jr.,RB,UTSA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4200,45173820,7.89,8.83,1.88,12.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Brandon High Jr.,RB,UTSA,Night,12/5/2026,"Night Night 12/5 8:00PM, 2 Games",4200,45191756,7.89,8.83,1.88,12.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
 Anthony Woods,CPT,UCLA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),8400,45192375,5.09,8.71,0.61,25.2,,4.5,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,
-Elija Lofton,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45174185,7.95,8.68,1.99,12,,,20,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
+Elija Lofton,WR,MIA,Saturday,12/5/2026,"Saturday Saturday 12/5 12:00PM, 5 Games",4000,45174185,7.95,8.68,1.99,12,,,18.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Antonio Meeks,CPT,WAKE,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),5400,45192234,6.99,8.65,1.29,16.2,,,21.5,,,,,,,n/a,WAKE @ MIA,Wake Forest @ Miami (FL),Bank of America Stadium,outdoor,ABC,12/5/2026,,
 Khobie Martin,CPT,IU,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 8:00PM (UCLA @ IU),7500,45192377,5.04,8.53,0.67,22.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/5/2026,,Breaking
 Luke Nickel,CPT,MIA,Showdown Captain Mode,12/5/2026,Showdown Captain Mode Showdown Captain Mode 12/5 12:00PM (WAKE @ MIA),13200,45192210,0.69,8.47,0.05,39.6,,,,,,,,,,,,,,,,12/5/2026,,
