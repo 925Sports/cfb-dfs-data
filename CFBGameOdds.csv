@@ -1,5 +1,3 @@
 event_id,commence_time,home_team,away_team,spread_home,spread_away,total,ml_home,ml_away,n_books
-95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:11:49Z,Indiana Hoosiers,UCLA Bruins,-8.46,8.46,51.53,-559.27,356.93,15
-12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:16:00Z,UTSA Roadrunners,North Texas Mean Green,-6.82,6.82,51.57,-436.07,291.27,15
-ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,-1.0,1.0,38.57,-118.15,-26.62,15
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,-0.93,0.93,38.57,-114.69,-107.0,15
 f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,-2.5,2.5,54.5,-137.0,114.0,1
