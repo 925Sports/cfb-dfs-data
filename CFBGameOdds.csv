@@ -1,14 +1,14 @@
 event_id,commence_time,home_team,away_team,spread_home,spread_away,total,ml_home,ml_away,n_books
-ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,2.8,-2.8,36.98,120.86,-145.14,21
+ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,2.83,-2.83,37.07,122.76,-147.48,21
 2b9c57781640f89a366cb84deb8ca152,2026-12-15T22:30:00Z,Tulsa Golden Hurricane,Kennesaw State Owls,-6.83,6.83,53.28,-284.62,228.81,18
-8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo Bulls,North Texas Mean Green,11.67,-11.67,57.42,350.31,-463.56,18
+8530fca72fafd8feddc42d15f3300f63,2026-12-16T02:00:00Z,Buffalo Bulls,North Texas Mean Green,11.64,-11.64,57.42,350.31,-463.56,18
 9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,Fresno State Bulldogs,South Alabama Jaguars,-4.78,4.78,55.56,-205.81,169.75,18
 bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2.86,-2.86,65.47,126.75,-151.88,18
-8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,-13.5,13.5,54.5,-526.69,389.81,18
-3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,-1.5,1.5,43.63,-122.84,60.11,19
-d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,-4.11,4.11,36.82,-197.37,162.95,19
-72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Texas Longhorns,Boise State Broncos,-20.37,20.37,51.45,-1588.21,861.84,19
-caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,-6.95,6.95,64.39,-269.37,217.37,19
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,-13.5,13.5,54.5,-529.81,391.06,18
+3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,-1.56,1.56,43.61,-122.89,57.78,18
+d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,-4.11,4.11,36.82,-197.11,162.95,19
+72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Texas Longhorns,Boise State Broncos,-20.37,20.37,51.45,-1588.74,861.84,19
+caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,-6.95,6.95,64.39,-269.37,217.11,19
 8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,3.06,-3.06,52.84,138.14,-166.14,16
 be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,-12.06,12.06,56.0,-438.93,329.29,16
 f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,2.8,-2.8,55.67,119.46,-144.08,15
