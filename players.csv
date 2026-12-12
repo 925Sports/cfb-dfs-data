@@ -23,7 +23,7 @@ Bishop Davenport,QB,SALA,Showdown Captain Mode,12/16/2026,Showdown Captain Mode 
 Cale Hellums,QB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),11200,45229174,19.1,21.13,1.71,33.6,0.5,67,,49.5,,,,,,n/a,NAVY @ ARMY,Navy @ Army,MetLife Stadium,outdoor,CBS,12/12/2026,,
 Oran Singleton Jr.,WR,TLSA,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",8200,45282136,20.34,21.1,2.48,24.6,,,,,,0.5,,,,n/a,KENN @ TLSA,Kennesaw St @ Tulsa,Cramton Bowl,outdoor,ESPN,12/15/2026,,
 Rickie Collins,CPT,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),14100,45287220,15.2,20.62,1.08,42.3,,,,,,,,,,,,,,,,12/15/2026,,
-Messiah Burch,CPT,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),14100,45287360,15.8,20.57,1.12,42.3,,70,,,,,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
+Messiah Burch,CPT,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),14100,45287360,15.61,20.41,1.11,42.3,,70,,,,,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
 Boogie Woods III,CPT,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),12900,45287222,15.78,20.36,1.22,38.7,,,,,,,,,,,,,,,,12/15/2026,,
 Mason Cumbie,CPT,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),11700,45287365,16.6,20.3,1.42,35.1,,,,,,,,,,,,,,,,12/15/2026,,
 Justin Stevenson,CPT,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),12600,45287363,16.87,20.22,1.34,37.8,,,57,,,0.5,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,Breaking
@@ -31,8 +31,8 @@ Tayven Jackson,QB,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Sho
 Jason Wright,CPT,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),13200,45287362,15.99,18.82,1.21,39.6,0.5,9.5,,171.5,,,27,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
 Justin Stevenson,WR,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),8400,45287295,16.87,18.21,2.01,25.2,,,57,,,0.5,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,Breaking
 Tayven Jackson,QB,UNT,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",7000,45282013,17.4,18.12,2.49,21,,,,,,,,,,,,,,,,12/15/2026,Q,Recent
-Messiah Burch,RB,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),9400,45287292,15.8,18.03,1.68,28.2,,70,,,,,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
 Mason Cumbie,QB,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),7800,45287297,16.6,17.96,2.13,23.4,,,,,,,,,,,,,,,,12/15/2026,,
+Messiah Burch,RB,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),9400,45287292,15.61,17.87,1.66,28.2,,70,,,,,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
 Rickie Collins,QB,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),9400,45287150,15.2,17.8,1.62,28.2,,,,,,,,,,,,,,,,12/15/2026,,
 Boogie Woods III,RB,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),8600,45287152,15.78,17.78,1.83,25.8,,,,,,,,,,,,,,,,12/15/2026,,
 Javon Ross,CPT,TLSA,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),10500,45287227,14.03,17.52,1.34,31.5,,,,,,,,,,,,,,,,12/15/2026,,
@@ -42,9 +42,9 @@ Jason Wright,QB,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Show
 Anthony Eager,CPT,SALA,Showdown Captain Mode,12/16/2026,Showdown Captain Mode Showdown Captain Mode 12/16 7:30PM (SALA @ FRES),12000,45287511,13.12,17.24,1.09,36,,,41,,,,,,,n/a,USA @ FRES,S. Alabama @ Fresno St,Hiram Bithorn Stadium,outdoor,CBS Sports,12/16/2026,,
 Justin Stevenson,WR,UNT,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",6100,45282139,16.87,17.1,2.77,18.3,,,57,,,0.5,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,Breaking
 Jimmy Calloway,CPT,TLSA,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),11400,45287225,12.46,16.81,1.09,34.2,,,,,,,,,,,,,,,,12/15/2026,,
-Messiah Burch,RB,BUFF,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",7000,45282058,15.8,16.74,2.26,21,,70,,,,,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
 Boogie Woods III,RB,KENNS,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",6800,45282061,15.78,16.7,2.32,20.4,,,,,,,,,,,,,,,,12/15/2026,,
 Damari Alston,CPT,TLSA,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),11100,45287226,12.92,16.59,1.16,33.3,,,,,,0.5,,,,n/a,KENN @ TLSA,Kennesaw St @ Tulsa,Cramton Bowl,outdoor,ESPN,12/15/2026,,
+Messiah Burch,RB,BUFF,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",7000,45282058,15.61,16.58,2.23,21,,70,,,,,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
 Mason Cumbie,QB,BUFF,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",5500,45282027,16.6,16.58,3.02,16.5,,,,,,,,,,,,,,,,12/15/2026,,
 Dylan Gary,CPT,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),9600,45287229,13.27,16.38,1.38,28.8,,,,,,,,,,,,,,,,12/15/2026,,
 Michael Barrow,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),12600,45229302,11.67,16.37,0.93,37.8,,22,,,,,,,,n/a,NAVY @ ARMY,Navy @ Army,MetLife Stadium,outdoor,CBS,12/12/2026,,
@@ -58,7 +58,7 @@ Elijah Holmes,QB,BUFF,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Sho
 Corri Milliner,CPT,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),9900,45287368,12.09,15.61,1.22,29.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/15/2026,Q,
 Javon Ross,WR,TLSA,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),7000,45287157,14.03,15.42,2,21,,,,,,,,,,,,,,,,12/15/2026,,
 Kyle Koch,CPT,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),6900,45287380,14.02,15.35,2.03,20.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/15/2026,,
-Godspower Nwawuihe,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),13200,45229301,9.71,15.09,0.74,39.6,,53,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
+Godspower Nwawuihe,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),13200,45229301,9.7,15.08,0.73,39.6,,53,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
 Bryson Donelson,RB,FRES,Showdown Captain Mode,12/16/2026,Showdown Captain Mode Showdown Captain Mode 12/16 7:30PM (SALA @ FRES),8200,45287430,12.99,15.08,1.58,24.6,,53,,,,,,,,n/a,USA @ FRES,S. Alabama @ Fresno St,Hiram Bithorn Stadium,outdoor,CBS Sports,12/16/2026,,
 Anthony Eager,WR,SALA,Showdown Captain Mode,12/16/2026,Showdown Captain Mode Showdown Captain Mode 12/16 7:30PM (SALA @ FRES),8000,45287431,13.12,15.08,1.64,24,,,41,,,,,,,n/a,USA @ FRES,S. Alabama @ Fresno St,Hiram Bithorn Stadium,outdoor,CBS Sports,12/16/2026,,
 Elijah Holmes,QB,BUFF,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",4500,45282043,15.09,14.77,3.35,13.5,,,,,,,,,,,,,,,,12/15/2026,,
@@ -83,7 +83,7 @@ Jimmy Calloway,WR,TLSA,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 
 Kyle Koch,WR,UNT,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",3800,45282163,14.02,13.49,3.69,11.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/15/2026,,
 Keenan Phillips,CPT,SALA,Showdown Captain Mode,12/16/2026,Showdown Captain Mode Showdown Captain Mode 12/16 7:30PM (SALA @ FRES),9600,45287515,9.53,13.38,0.99,28.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/16/2026,,
 Chance Morrow,WR,BUFF,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",5300,45282148,12.08,12.77,2.28,15.9,,,37.5,,,,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
-Godspower Nwawuihe,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),8800,45229177,9.71,12.71,1.1,26.4,,53,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
+Godspower Nwawuihe,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),8800,45229177,9.7,12.71,1.1,26.4,,53,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
 Zion Booker,WR,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),4200,45287177,12.49,12.51,2.97,12.6,,,,,,,,,,,,,,,,12/15/2026,,
 Brendon Haygood,CPT,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),12300,45287364,6.34,12.45,0.52,36.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/15/2026,,Breaking
 Brayden Munroe,WR,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),4600,45287176,12.09,12.43,2.63,13.8,,,,,,,,,,,,,,,,12/15/2026,,
@@ -107,7 +107,7 @@ Keenan Jackson Jr.,RB,UNT,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Ga
 Brendon Haygood,RB,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),8200,45287296,6.34,9.99,0.77,24.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/15/2026,,Breaking
 Ezekiel Avit,CPT,FRES,Showdown Captain Mode,12/16/2026,Showdown Captain Mode Showdown Captain Mode 12/16 7:30PM (SALA @ FRES),7800,45287530,6.58,9.94,0.84,23.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/16/2026,,
 Samari Howard,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),7800,45229179,6.9,9.87,0.88,23.4,,,7,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
-Vic Listorti,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),10800,45229304,4.19,9.26,0.39,32.4,,16,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
+Vic Listorti,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),10800,45229304,4.19,9.27,0.39,32.4,,16,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
 Max Reese,WR,UNT,Tuesday 2-Game,12/15/2026,"Tuesday 2-Game Tuesday 2-Game 12/15 5:30PM, 2 Games",4000,45282157,8.58,9.2,2.14,12,,,22.5,,,,,,,n/a,BUFF @ UNT,Buffalo @ N. Texas,Ford Center at The Star,dome,ESPN,12/15/2026,,
 Baron Tipton,CPT,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),6300,45287381,6.62,9.08,1.05,18.9,,,,,,,,,,,,,,,,12/15/2026,,Breaking
 Jordan Collins,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),8700,45229318,5.23,8.99,0.6,26.1,,,10.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
@@ -122,7 +122,7 @@ Keenan Jackson Jr.,CPT,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mod
 Landon Varnes,CPT,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),12600,45287223,1.2,8.52,0.1,37.8,,,,,,,,,,,,,,,,12/15/2026,,
 Ezekiel Avit,WR,FRES,Showdown Captain Mode,12/16/2026,Showdown Captain Mode Showdown Captain Mode 12/16 7:30PM (SALA @ FRES),5200,45287450,6.58,8.38,1.26,15.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/16/2026,,
 Latrelle Murrell,CPT,KENNS,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 5:30PM (KENNS @ TLSA),8700,45287238,3.94,8.37,0.45,26.1,,,,,,,,,,,,,,,,12/15/2026,,
-Charles Robinson,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),9300,45229306,4.04,8.34,0.43,27.9,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
+Charles Robinson,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),9300,45229306,4.04,8.33,0.43,27.9,,,9.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
 Chaston Ditta,CPT,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),13500,45287361,0.23,8.28,0.02,40.5,,,,,,,,,,,,,,,,12/15/2026,Q,Recent
 Keenan Jackson Jr.,RB,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),1000,45287326,9.54,8.23,9.54,3,,,,,,,,,,,,,,,,12/15/2026,,
 Bryson Luter,QB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),9600,45229176,3.48,8.04,0.36,28.8,,19,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
@@ -504,7 +504,7 @@ Jadyn Jones,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showd
 Nick Osho,RB,UNT,Showdown Captain Mode,12/15/2026,Showdown Captain Mode Showdown Captain Mode 12/15 9:00PM (BUFF @ UNT),1000,45287327,0.49,0.99,0.49,3,,,,,,,,,,,,,,,,12/15/2026,,
 Brady Mott,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1000,45229296,0,0,0,0,,,,,,,,0,,,,,,,,12/12/2026,OUT,
 Andrew Chavez,RB,FRES,Showdown Captain Mode,12/16/2026,Showdown Captain Mode Showdown Captain Mode 12/16 7:30PM (SALA @ FRES),1000,45287466,0.42,0.94,0.42,3,,,,,,,,,,,,,,,,12/16/2026,,
-Evan Blouir,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1500,45229345,0,0.9,0,4.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
+Evan Blouir,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1500,45229345,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/12/2026,,
 Demani Stewart,CPT,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1500,45229346,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/12/2026,,
 Andre Gilbert Jr.,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1500,45229347,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/12/2026,,
 Tre Jones III,CPT,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1500,45229352,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/12/2026,,
@@ -659,7 +659,7 @@ Jarvis Washington Jr.,CPT,SALA,Showdown Captain Mode,12/16/2026,Showdown Captain
 Theo Elwell,WR,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1000,45229272,0.36,0.89,0.36,3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
 Casey Smith,WR,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1000,45229285,0.36,0.89,0.36,3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
 Jaylen Garrison,WR,FRES,Showdown Captain Mode,12/16/2026,Showdown Captain Mode Showdown Captain Mode 12/16 7:30PM (SALA @ FRES),1200,45287464,0,0.72,0,3.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/16/2026,,
-Evan Blouir,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1000,45229221,0,0.6,0,3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/12/2026,,
+Evan Blouir,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1000,45229221,0,0.6,0,3,,,,,,,,,,,,,,,,12/12/2026,,
 Demani Stewart,RB,ARMY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1000,45229222,0,0.6,0,3,,,,,,,,,,,,,,,,12/12/2026,,
 Andre Gilbert Jr.,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1000,45229223,0,0.6,0,3,,,,,,,,,,,,,,,,12/12/2026,,
 Tre Jones III,RB,NAVY,Showdown Captain Mode,12/12/2026,Showdown Captain Mode Showdown Captain Mode 12/12 3:00PM (NAVY @ ARMY),1000,45229228,0,0.6,0,3,,,,,,,,,,,,,,,,12/12/2026,,
