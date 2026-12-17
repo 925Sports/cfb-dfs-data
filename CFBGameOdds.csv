@@ -1,17 +1,17 @@
 event_id,commence_time,home_team,away_team,spread_home,spread_away,total,ml_home,ml_away,n_books
-9f52fe1752290861f138520867512ec2,2026-12-17T00:30:00Z,South Alabama Jaguars,Fresno State Bulldogs,3.18,-3.18,56.32,130.84,-157.11,19
-bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2.37,-2.37,67.84,108.53,-130.42,19
-8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,-15.53,15.53,54.5,-675.11,476.0,19
-3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,1.29,-1.29,43.87,-43.71,-118.88,19
-d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,-4.37,4.37,36.58,-206.68,170.11,19
-72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Texas Longhorns,Boise State Broncos,-18.97,18.97,51.45,-1303.74,753.74,19
-caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,-7.53,7.53,62.47,-325.32,256.68,19
-8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,6.26,-6.26,52.42,191.47,-235.42,19
-be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,-13.5,13.5,55.87,-472.21,353.42,19
-f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,2.83,-2.83,55.5,121.31,-145.69,18
-ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Georgia Southern Eagles,Toledo Rockets,-10.63,10.63,52.74,-416.76,317.59,19
+9f52fe1752290861f138520867512ec2,2026-12-17T00:34:45Z,South Alabama Jaguars,Fresno State Bulldogs,20.81,-20.81,58.35,2450.0,-17500.0,13
+bb3628c3e954ea7dfbb3b4469b7a1259,2026-12-18T16:00:00Z,Florida Atlantic Owls,UConn Huskies,2.42,-2.42,67.95,108.79,-130.68,19
+8e52a80ab735764d2b74aa0eeeac9978,2026-12-18T19:30:00Z,Alabama Crimson Tide,Cincinnati Bearcats,-15.71,15.71,54.5,-690.63,483.11,19
+3a3e2a092374bb4b00bc443f3feb8abc,2026-12-19T01:00:00Z,BYU Cougars,Indiana Hoosiers,1.26,-1.26,43.32,-43.88,-118.94,19
+d94a023332980f94da087d07618884ff,2026-12-19T17:00:00Z,Tennessee Volunteers,Iowa Hawkeyes,-4.26,4.26,36.68,-204.58,169.05,19
+72454370ae4133ce910736bd79a3035c,2026-12-19T20:30:00Z,Texas Longhorns,Boise State Broncos,-19.05,19.05,51.45,-1233.63,734.79,19
+caa5491e80a29e45e2c769070ec1c5eb,2026-12-20T00:30:00Z,Miami Hurricanes,Texas Tech Red Raiders,-8.42,8.42,62.25,-349.17,273.44,18
+8bf72d4cb8d7d39f79e05702829dedd9,2026-12-21T16:00:00Z,Middle Tennessee Blue Raiders,Appalachian State Mountaineers,6.26,-6.26,52.32,191.47,-235.42,19
+be5b68d6fff3371df67b57000711f8ea,2026-12-21T19:30:00Z,Texas State Bobcats,Western Michigan Broncos,-13.5,13.5,56.03,-471.95,352.89,19
+f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,2.81,-2.81,55.5,121.0,-145.69,18
+ebb4c46adec63fa370e60207b51e0400,2026-12-22T22:00:00Z,Georgia Southern Eagles,Toledo Rockets,-10.61,10.61,52.74,-417.65,318.18,19
 d677fdea16b36a6b8db435d9decff508,2026-12-23T01:30:00Z,Washington Huskies,Arizona State Sun Devils,-6.05,6.05,50.29,-232.59,189.41,19
-f035cad2bdb8b19bf0938d18f4915676,2026-12-23T19:00:00Z,Jacksonville State Gamecocks,Louisiana Ragin Cajuns,2.79,-2.79,50.47,120.06,-144.06,19
+f035cad2bdb8b19bf0938d18f4915676,2026-12-23T19:00:00Z,Jacksonville State Gamecocks,Louisiana Ragin Cajuns,2.84,-2.84,50.47,121.12,-145.41,19
 af8900e946a6840c2f6e9b3af9282d8e,2026-12-23T22:30:00Z,Air Force Falcons,UTSA Roadrunners,-8.45,8.45,53.47,-320.35,252.35,19
 3194427132e289fee47770503fb20f06,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,-2.18,2.18,65.58,-131.65,109.65,19
 33c9688a56ae6199caaa2686d405f3c6,2026-12-24T02:00:00Z,New Mexico Lobos,Liberty Flames,3.0,-3.0,44.06,129.56,-155.38,18
@@ -21,26 +21,26 @@ e69eb022c3cc916714a48e311539e72e,2026-12-26T17:00:00Z,Northwestern Wildcats,Virg
 59f9bd5bf7d7825ad41dc7ac9d7a331d,2026-12-26T19:00:00Z,Pittsburgh Panthers,James Madison Dukes,3.72,-3.72,51.72,153.12,-185.69,18
 81b0c9d71581164c4ad3a7649eb2eb90,2026-12-26T20:30:00Z,North Carolina Tar Heels,Illinois Fighting Illini,-6.47,6.47,47.92,-241.69,196.69,18
 68a4f15bd92b2fba6805710e62db9180,2026-12-26T22:30:00Z,Central Michigan Chippewas,Marshall Thundering Herd,3.31,-3.31,48.75,142.31,-171.12,18
-91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,-3.38,3.38,41.65,-159.8,133.0,17
+91cd365f6b05c2b79cfade8a41549b89,2026-12-27T00:30:00Z,UCF Knights,Minnesota Golden Gophers,-3.39,3.39,41.64,-159.75,133.38,18
 a4b7793adf371b39719d8a86e500e038,2026-12-28T19:00:00Z,Virginia Tech Hokies,Army Black Knights,-3.5,3.5,49.82,-166.47,138.27,17
 300f25965fc41a09de342864c6acebca,2026-12-28T22:00:00Z,Arizona Wildcats,Duke Blue Devils,-4.65,4.65,51.47,-205.07,167.73,17
 1959255d1e50cb582a1aaece9ae0fa0e,2026-12-29T19:00:00Z,South Carolina Gamecocks,East Carolina Pirates,-14.24,14.24,45.97,-638.67,449.33,17
 c19bc0f5ff3f1da6ee3a1f6bc9ea570d,2026-12-29T22:30:00Z,Clemson Tigers,Oklahoma State Cowboys,-2.26,2.26,51.41,-132.4,109.87,17
-6c1917fc0261e4f15e82c480e4eccedc,2026-12-30T02:00:00Z,Oregon Ducks,Houston Cougars,-3.71,3.71,55.65,-170.73,141.0,17
-bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Auburn Tigers,Louisville Cardinals,-7.29,7.29,49.56,-270.73,216.87,17
-2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Kentucky Wildcats,Penn State Nittany Lions,-3.0,3.0,46.5,-152.13,126.13,17
+6c1917fc0261e4f15e82c480e4eccedc,2026-12-30T02:00:00Z,Oregon Ducks,Houston Cougars,-3.71,3.71,56.29,-170.73,141.0,17
+bf2ce709283431569460ec0071bc947b,2026-12-30T16:30:00Z,Auburn Tigers,Louisville Cardinals,-7.29,7.29,49.56,-271.07,217.2,17
+2e4a59a16f781cbe48729602229c826b,2026-12-30T20:00:00Z,Kentucky Wildcats,Penn State Nittany Lions,-2.85,2.85,46.5,-149.07,123.33,17
 3a6f1aa778073678bf480e7ea6a4f2a5,2026-12-31T00:30:00Z,Utah Utes,Miami Hurricanes,2.86,-2.86,59.71,122.17,-146.67,7
 74d55d760fa01449a948b2394e5f9b75,2026-12-31T17:00:00Z,Nebraska Cornhuskers,Florida Gators,2.72,-2.72,47.34,118.57,-143.14,16
 4ccfae94cd012a831b8e7b9fbcbe8b02,2026-12-31T19:00:00Z,UCLA Bruins,SMU Mustangs,-4.5,4.5,48.9,-198.62,163.85,15
 6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:45:00Z,Ole Miss Rebels,USC Trojans,1.14,-1.14,60.39,-43.77,-115.38,14
-ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,-3.13,3.13,41.97,-161.08,134.0,15
+ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,-3.13,3.13,41.97,-160.31,133.62,15
 366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,-10.31,10.31,42.62,-402.5,309.17,8
-4dccf0f0b6da823c8123e0539eff1250,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Tennessee Volunteers,-7.31,7.31,43.62,-289.5,231.67,8
+4dccf0f0b6da823c8123e0539eff1250,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Tennessee Volunteers,-7.31,7.31,43.62,-290.83,232.5,8
 876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,-16.5,16.5,47.25,-1070.0,645.0,8
 c50ba8aa619a54139df6e3acdfd4307e,2027-01-01T21:00:00Z,Georgia Bulldogs,Indiana Hoosiers,-13.88,13.88,45.38,-717.5,491.67,8
 d5cae4cd064ed28305646a7d10837992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Boise State Broncos,-13.75,13.75,59.38,-508.33,377.5,8
 5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,3.5,-3.5,49.0,148.33,-181.0,8
-497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,4.07,-4.07,37.5,165.38,-201.08,15
+497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,3.8,-3.8,37.5,161.46,-196.62,15
 500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,7.13,-7.13,55.93,234.23,-289.62,15
 93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,-10.43,10.43,44.5,-409.17,310.83,14
 6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,-6.5,6.5,52.07,-238.08,195.15,15
