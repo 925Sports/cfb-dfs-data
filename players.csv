@@ -15,7 +15,7 @@ Brad Jackson,QB,TXST,Showdown Captain Mode,12/21/2026,Showdown Captain Mode Show
 Reed Harris,CPT,ASU,Showdown Captain Mode,12/22/2026,Showdown Captain Mode Showdown Captain Mode 12/22 8:30PM (ASU @ UW),15300,45373983,20.94,25.93,1.37,45.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/22/2026,,
 Thomas Castellanos,QB,TTU,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Showdown Captain Mode 12/19 7:30PM (TTU @ MIA),10000,45298165,25.34,25.71,2.53,30,0.5,46,,206,,0.5,27.5,21.975,,n/a,TTU @ MIA,Texas Tech @ Miami (FL),Hard Rock Stadium,outdoor,TNT/truTV/HBO Max,12/19/2026,,
 Roman Gagliano,CPT,MTSU,Showdown Captain Mode,12/21/2026,Showdown Captain Mode Showdown Captain Mode 12/21 11:00AM (APPST @ MTSU),9000,45349066,0,0,0,0,,,,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/21/2026,OUT,
-Braden Atkinson,CPT,ORST,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 7:30PM (STAN @ ORST),15900,45376806,19.91,25.47,1.25,47.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,Q,
+Braden Atkinson,CPT,ORST,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 7:30PM (STAN @ ORST),15900,45376806,19.91,25.47,1.25,47.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,D,Breaking
 Darian Mensah,QB,MIA,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Showdown Captain Mode 12/19 7:30PM (TTU @ MIA),11000,45298163,24.4,25.26,2.22,33,1.5,9.5,,253.5,,,33.5,20.875,,n/a,TTU @ MIA,Texas Tech @ Miami (FL),Hard Rock Stadium,outdoor,TNT/truTV/HBO Max,12/19/2026,,
 Thomas Castellanos,QB,TTU,Saturday 3-Game,12/19/2026,"Saturday 3-Game Saturday 3-Game 12/19 12:00PM, 3 Games",8000,45295848,25.34,25.23,3.17,24,0.5,46,,206,,0.5,27.5,21.975,,n/a,TTU @ MIA,Texas Tech @ Miami (FL),Hard Rock Stadium,outdoor,TNT/truTV/HBO Max,12/19/2026,,
 Thomas Castellanos,QB,TTU,Night,12/19/2026,"Night Night 12/19 3:30PM, 2 Games",8000,45297473,25.34,25.23,3.17,24,0.5,46,,206,,0.5,27.5,21.975,,n/a,TTU @ MIA,Texas Tech @ Miami (FL),Hard Rock Stadium,outdoor,TNT/truTV/HBO Max,12/19/2026,,
@@ -48,7 +48,7 @@ DeSean Bishop,CPT,TENN,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Sh
 Malachi Singleton,CPT,APPST,Showdown Captain Mode,12/21/2026,Showdown Captain Mode Showdown Captain Mode 12/21 11:00AM (APPST @ MTSU),15600,45349055,17.57,22.84,1.13,46.8,1.5,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/21/2026,,
 Evan Medders,QB,AF,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 5:30PM (UTSA @ AF),12000,45376420,19.49,22.79,1.62,36,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,,
 Demond Williams Jr.,QB,UW,Tuesday 2-Game,12/22/2026,"Tuesday 2-Game Tuesday 2-Game 12/22 5:00PM, 2 Games",8200,45372823,22.46,22.67,2.74,24.6,1.5,32.5,,251.5,,0.5,33.5,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/22/2026,,Breaking
-Braden Atkinson,QB,ORST,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 7:30PM (STAN @ ORST),10600,45376735,19.91,22.29,1.88,31.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,Q,
+Braden Atkinson,QB,ORST,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 7:30PM (STAN @ ORST),10600,45376735,19.91,22.29,1.88,31.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,D,Breaking
 Max Johnson,CPT,GSU,Showdown Captain Mode,12/22/2026,Showdown Captain Mode Showdown Captain Mode 12/22 5:00PM (TOL @ GSU),15600,45373839,17.52,22.2,1.12,46.8,1.5,,,159.5,,,,,,n/a,TOL @ GASO,Toledo @ GA Southern,Acrisure Bounce House,outdoor,ESPN,12/22/2026,,
 Kemper Hodges,QB,AF,Wednesday,12/23/2026,"Wednesday Wednesday 12/23 2:00PM, 4 Games",8500,45374054,21.36,22.19,2.51,25.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,Q,
 Bear Bachmeier,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),17100,45289563,18.88,22.12,1.1,51.3,0.5,35,,172.5,,,23.5,17.375,,n/a,IND @ BYU,Indiana @ BYU,LaVell Edwards Stadium,outdoor,ESPN,12/18/2026,,
@@ -65,8 +65,8 @@ Reed Harris,WR,ASU,Tuesday 2-Game,12/22/2026,"Tuesday 2-Game Tuesday 2-Game 12/2
 John Alan Richter,CPT,TOL,Showdown Captain Mode,12/22/2026,Showdown Captain Mode Showdown Captain Mode 12/22 5:00PM (TOL @ GSU),14400,45373841,15.88,21.34,1.1,43.2,,,,,,,,,,,,,,,,12/22/2026,,
 Chris Lawson,CPT,UW,Showdown Captain Mode,12/22/2026,Showdown Captain Mode Showdown Captain Mode 12/22 8:30PM (ASU @ UW),13200,45373986,17.2,21.23,1.3,39.6,,,60,,,,,,,n/a,ASU @ WASH,Arizona St @ Washington,Independence Stadium,outdoor,ESPN,12/22/2026,,
 Mark Fletcher Jr.,CPT,MIA,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Showdown Captain Mode 12/19 7:30PM (TTU @ MIA),12300,45298246,18.55,21.12,1.51,36.9,,60,8,,,,,14.225,,n/a,TTU @ MIA,Texas Tech @ Miami (FL),Hard Rock Stadium,outdoor,TNT/truTV/HBO Max,12/19/2026,,
-Braden Atkinson,QB,ORST,Wednesday,12/23/2026,"Wednesday Wednesday 12/23 2:00PM, 4 Games",8400,45374056,19.91,20.97,2.37,25.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,Q,
-Braden Atkinson,QB,ORST,Night,12/23/2026,"Night Night 12/23 7:30PM, 2 Games",8400,45376142,19.91,20.97,2.37,25.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,Q,
+Braden Atkinson,QB,ORST,Wednesday,12/23/2026,"Wednesday Wednesday 12/23 2:00PM, 4 Games",8400,45374056,19.91,20.97,2.37,25.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,D,Breaking
+Braden Atkinson,QB,ORST,Night,12/23/2026,"Night Night 12/23 7:30PM, 2 Games",8400,45376142,19.91,20.97,2.37,25.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,D,
 Evan Medders,QB,AF,Wednesday,12/23/2026,"Wednesday Wednesday 12/23 2:00PM, 4 Games",8700,45374052,19.49,20.81,2.24,26.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,,
 Jaquari Lewis,CPT,APPST,Showdown Captain Mode,12/21/2026,Showdown Captain Mode Showdown Captain Mode 12/21 11:00AM (APPST @ MTSU),13200,45349059,16.1,20.8,1.22,39.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/21/2026,,
 Beau Sparks,WR,TXST,Monday 2-Game,12/21/2026,"Monday 2-Game Monday 2-Game 12/21 11:00AM, 2 Games",6700,45344433,20.91,20.76,3.12,20.1,,,49.5,,,,,,,n/a,WMU @ TXST,W. Michigan @ Texas St,Albertsons Stadium,outdoor,ESPN,12/21/2026,,
@@ -557,7 +557,7 @@ AJ Jones,CPT,MTSU,Showdown Captain Mode,12/21/2026,Showdown Captain Mode Showdow
 Micah Hudson,CPT,TTU,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Showdown Captain Mode 12/19 7:30PM (TTU @ MIA),4500,45298270,6.13,7.46,1.36,13.5,,,14,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/19/2026,,
 Quinten Joyner,RB,TTU,Saturday 3-Game,12/19/2026,"Saturday 3-Game Saturday 3-Game 12/19 12:00PM, 3 Games",4500,45295940,5.93,7.44,1.32,13.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/19/2026,,
 Quinten Joyner,RB,TTU,Night,12/19/2026,"Night Night 12/19 3:30PM, 2 Games",4500,45297512,5.93,7.44,1.32,13.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/19/2026,,
-Roger Saleapaga II,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),3600,45289596,0,0,0,0,,,,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/18/2026,OUT,Breaking
+Roger Saleapaga II,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),3600,45289596,6.6,7.44,1.83,10.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/18/2026,,
 Peyton Jones,RB,LIB,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 9:00PM (LIB @ UNM),5800,45376603,4.88,7.38,0.84,17.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,,
 Ziyon Butler,WR,MTSU,Showdown Captain Mode,12/21/2026,Showdown Captain Mode Showdown Captain Mode 12/21 11:00AM (APPST @ MTSU),4200,45349009,6.04,7.35,1.44,12.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/21/2026,,
 Jordan Clay,CPT,UW,Showdown Captain Mode,12/22/2026,Showdown Captain Mode Showdown Captain Mode 12/22 8:30PM (ASU @ UW),4800,45374011,5.59,7.35,1.16,14.4,,,,,,,,,,,,,,,,12/22/2026,,
@@ -617,7 +617,7 @@ Brian Bonner Jr.,RB,UW,Showdown Captain Mode,12/22/2026,Showdown Captain Mode Sh
 Justus Savage,RB,JACST,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 2:00PM (ULL @ JACST),6200,45376275,3.79,6.75,0.61,18.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,,
 Gavin Parkhurst,QB,TXST,Showdown Captain Mode,12/21/2026,Showdown Captain Mode Showdown Captain Mode 12/21 2:30PM (WMU @ TXST),10000,45349130,0.9,6.72,0.09,30,,,,,,,,,,,,,,,,12/21/2026,,
 Miles Williams,CPT,UNM,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 9:00PM (LIB @ UNM),5700,45376692,4.13,6.72,0.72,17.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,,
-Roger Saleapaga II,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),2400,45289522,0,0,0,0,,,,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/18/2026,OUT,Breaking
+Roger Saleapaga II,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),2400,45289522,6.6,6.72,2.75,7.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/18/2026,,
 Sam Lee,WR,TOL,Tuesday 2-Game,12/22/2026,"Tuesday 2-Game Tuesday 2-Game 12/22 5:00PM, 2 Games",3100,45373002,6.08,6.72,1.96,9.3,,,,,,,,,,,,,,,,12/22/2026,,
 Hollywood Smothers,CPT,TEX,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Showdown Captain Mode 12/19 3:30PM (BSU @ TEX),1500,45298124,0,0,0,0,,,,,,,,0,,,,,,,,12/19/2026,OUT,Breaking
 Mikey Keene,CPT,ASU,Showdown Captain Mode,12/22/2026,Showdown Captain Mode Showdown Captain Mode 12/22 8:30PM (ASU @ UW),10500,45373990,0.5,6.7,0.05,31.5,,,,,,,,,,,,,,,,12/22/2026,,
@@ -864,7 +864,7 @@ TK Keys,CPT,TENN,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Showdown
 Kyson Brown,RB,ASU,Tuesday 2-Game,12/22/2026,"Tuesday 2-Game Tuesday 2-Game 12/22 5:00PM, 2 Games",4400,45372891,3.05,5.08,0.69,13.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/22/2026,,
 Adam Parks,WR,WMU,Monday 2-Game,12/21/2026,"Monday 2-Game Monday 2-Game 12/21 11:00AM, 2 Games",3300,45344481,3.87,5.07,1.17,9.9,,,,,,,,,,,,,,,,12/21/2026,,
 Addison Ostrenga,WR,IOWA,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Showdown Captain Mode 12/19 12:00PM (IOWA @ TENN),2400,45297896,4.58,5.05,1.91,7.2,,,2.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/19/2026,,
-Sione Moa,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),8400,45289581,0,0,0,0,,,,,,,,0,,,,,,,,12/18/2026,OUT,Breaking
+Sione Moa,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),8400,45289581,0,5.04,0,25.2,,,,,,,,,,,,,,,,12/18/2026,,
 Henry Hasselbeck,QB,APPST,Monday 2-Game,12/21/2026,"Monday 2-Game Monday 2-Game 12/21 11:00AM, 2 Games",6300,45344312,1.58,5.04,0.25,18.9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/21/2026,,
 Trevor Gibbs,WR,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),2000,45289524,4.83,5.04,2.42,6,,,2.5,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/18/2026,,
 Anthony Miller,CPT,ASU,Showdown Captain Mode,12/22/2026,Showdown Captain Mode Showdown Captain Mode 12/22 8:30PM (ASU @ UW),2700,45374018,4.21,4.99,1.56,8.1,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/22/2026,,
@@ -1273,7 +1273,7 @@ Kristion Brooks,CPT,ULL,Showdown Captain Mode,12/23/2026,Showdown Captain Mode S
 Jarriett Buie,WR,IOWA,Showdown Captain Mode,12/19/2026,Showdown Captain Mode Showdown Captain Mode 12/19 12:00PM (IOWA @ TENN),1000,45297909,3.49,3.39,3.49,3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/19/2026,,
 Evan Poticher,WR,MTSU,Monday 2-Game,12/21/2026,"Monday 2-Game Monday 2-Game 12/21 11:00AM, 2 Games",3000,45344562,1.97,3.38,0.66,9,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/21/2026,,
 Grant Wayne,CPT,AF,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 5:30PM (UTSA @ AF),1500,45376562,3.09,3.37,2.06,4.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/23/2026,,
-Sione Moa,RB,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),5600,45289507,0,0,0,0,,,,,,,,0,,,,,,,,12/18/2026,OUT,Breaking
+Sione Moa,RB,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),5600,45289507,0,3.36,0,16.8,,,,,,,,,,,,,,,,12/18/2026,,
 Jason Brown Jr.,RB,ASU,Tuesday 2-Game,12/22/2026,"Tuesday 2-Game Tuesday 2-Game 12/22 5:00PM, 2 Games",4000,45372918,1.2,3.36,0.3,12,,,,,,,,,,,,,,,,12/22/2026,,
 Ansu Sanoe,RB,UW,Tuesday 2-Game,12/22/2026,"Tuesday 2-Game Tuesday 2-Game 12/22 5:00PM, 2 Games",4000,45372927,1.2,3.36,0.3,12,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/22/2026,,
 Shawn Miller,WR,UNM,Showdown Captain Mode,12/23/2026,Showdown Captain Mode Showdown Captain Mode 12/23 9:00PM (LIB @ UNM),1000,45376651,3.46,3.36,3.46,3,,,,,,,,,,,,,,,,12/23/2026,Q,
@@ -2201,14 +2201,14 @@ Fisher Ingersoll,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode 
 Kortez Rupert,CPT,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289620,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Jett Nelson,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289621,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Matthew Fredrick,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289623,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
-Tei Nacua,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289624,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,D,
+Tei Nacua,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289624,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Asher Young,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289625,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Jaidon Van Pelt,CPT,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289627,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Ethan Wood,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289628,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Cade Kaiser,CPT,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289629,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Myles Kendrick,CPT,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289631,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Parker Elmore,CPT,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289632,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
-Will Zundel,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289633,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,Breaking
+Will Zundel,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289633,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Blake Thiry,CPT,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289634,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
 Noah Moeaki,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289635,0,0.9,0,4.5,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/18/2026,,
 Josh Davis,CPT,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1500,45289636,0,0.9,0,4.5,,,,,,,,,,,,,,,,12/18/2026,,
@@ -2507,14 +2507,14 @@ Fisher Ingersoll,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode S
 Kortez Rupert,WR,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289546,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Jett Nelson,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289547,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Matthew Fredrick,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289549,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
-Tei Nacua,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289550,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,D,
+Tei Nacua,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289550,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Asher Young,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289551,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Jaidon Van Pelt,WR,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289553,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Ethan Wood,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289554,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Cade Kaiser,WR,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289555,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Myles Kendrick,WR,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289557,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Parker Elmore,WR,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289558,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
-Will Zundel,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289559,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,Breaking
+Will Zundel,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289559,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Blake Thiry,WR,IU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289560,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
 Noah Moeaki,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289561,0,0.6,0,3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/18/2026,,
 Josh Davis,WR,BYU,Showdown Captain Mode,12/18/2026,Showdown Captain Mode Showdown Captain Mode 12/18 8:00PM (IU @ BYU),1000,45289562,0,0.6,0,3,,,,,,,,,,,,,,,,12/18/2026,,
