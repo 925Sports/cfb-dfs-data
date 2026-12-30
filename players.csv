@@ -168,7 +168,7 @@ Ty Dieffenbach,QB,UCLA,Thursday,12/31/2026,"Thursday Thursday 12/31 12:00PM, 4 G
 Matt Zollers,QB,MIZZ,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 7:30PM (BAY @ MIZZ),7800,45496545,15.79,17,2.02,23.4,0.5,,,149.5,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/31/2026,,
 Gavin Freeman,WR,BAY,Thursday,12/31/2026,"Thursday Thursday 12/31 12:00PM, 4 Games",6100,45495316,16.71,17,2.74,18.3,,,54.5,,,,,,,n/a,BAY @ MIZZ,Baylor @ Missouri,Reliant Stadium,retractable_dome,ESPN,12/31/2026,,
 Gavin Freeman,WR,BAY,Night,12/31/2026,"Night Night 12/31 3:45PM, 2 Games",6100,45495877,16.71,17,2.74,18.3,,,54.5,,,,,,,n/a,BAY @ MIZZ,Baylor @ Missouri,Reliant Stadium,retractable_dome,ESPN,12/31/2026,,
-Willie Rodriguez,CPT,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),9300,45480796,14.59,16.99,1.57,27.9,,,32.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,,
+Willie Rodriguez,CPT,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),9300,45480796,14.59,16.99,1.57,27.9,,,32.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,Q,
 Jermane Hayes,CPT,MEM,Showdown Captain Mode,1/2/2026,Showdown Captain Mode Showdown Captain Mode 1/2 3:30PM (MEM @ LT),11700,45549127,12.41,16.95,1.06,35.1,,,,,,,,,,,,,,,,1/2/2027,,
 Rocky Beers,CPT,OU,Showdown Captain Mode,1/2/2026,Showdown Captain Mode Showdown Captain Mode 1/2 12:00PM (OU @ WISC),10800,45549723,13.06,16.93,1.21,32.4,,,,,,,,,,,,,,,,1/2/2027,,
 Mark Fletcher Jr.,RB,MIA,Night,12/30/2026,"Night Night 12/30 3:00PM, 2 Games",6900,45480106,16.29,16.9,2.36,20.7,,42,10,,,,,11.075,,n/a,MIA @ UTAH,Miami (FL) @ Utah,State Farm Stadium,retractable_dome,TNT/truTV/HBO Max,12/30/2026,,
@@ -204,8 +204,8 @@ Carson Hansen,CPT,PSU,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Sho
 Jemyri Davis,WR,MEM,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",5500,45537959,15.44,15.65,2.81,16.5,,,,,,,,,,,,,,,,1/2/2027,,
 Kevin Jennings,QB,SMU,Thursday,12/31/2026,"Thursday Thursday 12/31 12:00PM, 4 Games",7200,45495068,14.26,15.43,1.98,21.6,0.5,,,184,,,,,,n/a,SMU @ UCLA,SMU @ UCLA,Sun Bowl,outdoor,CBS/Paramount+,12/31/2026,,
 Nate Frazier,RB,UGA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 4:00PM (BYU @ UGA),8600,45493687,12.74,15.35,1.48,25.8,,,,,,,,,,,,,,,,1/1/2027,,Breaking
-Kenny Darby,CPT,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),10200,45480794,11.97,15.32,1.17,30.6,,,34.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,D,Breaking
-Willie Rodriguez,WR,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),6200,45480719,14.59,15.31,2.35,18.6,,,32.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,,
+Kenny Darby,CPT,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),10200,45480794,11.97,15.32,1.17,30.6,,,34.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,Q,Breaking
+Willie Rodriguez,WR,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),6200,45480719,14.59,15.31,2.35,18.6,,,32.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,Q,
 Jackson Williams,WR,NDSU,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",6400,45537944,14.23,15.22,2.22,19.2,,,,,,,,,,,,,,,,1/2/2027,,
 Jackson Williams,WR,NDSU,Night,1/2/2026,"Night Night 1/2 4:30PM, 2 Games",6400,45549409,14.23,15.22,2.22,19.2,,,,,,,,,,,,,,,,1/2/2027,,
 Cooper Barkate,WR,MIA,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 7:30PM (MIA @ UTAH),6600,45480559,14.34,15.21,2.17,19.8,,,19.5,,,,,8.525,,n/a,MIA @ UTAH,Miami (FL) @ Utah,State Farm Stadium,retractable_dome,TNT/truTV/HBO Max,12/30/2026,,
@@ -228,13 +228,13 @@ Aidan Mizell,CPT,UCLA,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Sho
 Semaj Morgan,WR,UCLA,Thursday,12/31/2026,"Thursday Thursday 12/31 12:00PM, 4 Games",5000,45495337,14.64,14.71,2.93,15,,,42,,,,,,,n/a,SMU @ UCLA,SMU @ UCLA,Sun Bowl,outdoor,CBS/Paramount+,12/31/2026,,
 Wayshawn Parker,CPT,UTAH,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 7:30PM (MIA @ UTAH),11400,45480635,11.47,14.66,1.01,34.2,,24.5,12,,,,,10.925,,n/a,MIA @ UTAH,Miami (FL) @ Utah,State Farm Stadium,retractable_dome,TNT/truTV/HBO Max,12/30/2026,,Breaking
 Caleb Odom,CPT,MISS,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 3:45PM (USC @ MISS),8100,45496784,12.54,14.66,1.55,24.3,,,32.5,,,,,,,n/a,USC @ MISS,USC  @ Ole Miss,Allegiant Stadium,dome,ESPN,12/31/2026,,
-Willie Rodriguez,WR,UK,Night,12/30/2026,"Night Night 12/30 3:00PM, 2 Games",5000,45480178,14.59,14.66,2.92,15,,,32.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,,
+Willie Rodriguez,WR,UK,Night,12/30/2026,"Night Night 12/30 3:00PM, 2 Games",5000,45480178,14.59,14.66,2.92,15,,,32.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,Q,
 Micah Gilbert,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",5600,45491621,14.07,14.62,2.51,16.8,,,,,,,,,,,,,,,,1/1/2027,,
 Jermane Hayes,WR,MEM,Showdown Captain Mode,1/2/2026,Showdown Captain Mode Showdown Captain Mode 1/2 3:30PM (MEM @ LT),7800,45549056,12.41,14.61,1.59,23.4,,,,,,,,,,,,,,,,1/2/2027,,
 King Miller,CPT,USC,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 3:45PM (USC @ MISS),11100,45496770,9.75,14.46,0.88,33.3,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/31/2026,,
 Caden Knighten,CPT,BAY,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 7:30PM (BAY @ MIZZ),11400,45496616,9.35,14.32,0.82,34.2,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/31/2026,,
 Jalen Cooper,CPT,SMU,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 2:00PM (SMU @ UCLA),10800,45496476,9.79,14.31,0.91,32.4,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/31/2026,,
-CJ Baxter,CPT,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),12900,45480787,8.14,14.25,0.63,38.7,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/30/2026,Q,Breaking
+CJ Baxter,CPT,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),12900,45480787,0,0,0,0,,,,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/30/2026,OUT,Breaking
 Koby Howard,CPT,PSU,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),12000,45480790,8.76,14.21,0.73,36,,,,,,,,,,,,,,,,12/30/2026,,
 Legend Glasker,WR,BYU,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 4:00PM (BYU @ UGA),8400,45493689,11.35,14.12,1.35,25.2,,,,,,,,,,,,,,,,1/1/2027,,
 Trey'Dez Green,WR,LSU,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",3000,45538349,15.39,14.12,5.13,9,,,,,,,,,,,,,,,,1/2/2027,D,
@@ -257,7 +257,7 @@ Kamari Moulton,CPT,IOWA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Sho
 Rocky Beers,WR,OU,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",5200,45537965,13.06,13.57,2.51,15.6,,,,,,,,,,,,,,,,1/2/2027,,
 Kewan Lacy,CPT,MISS,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 3:45PM (USC @ MISS),1500,45496804,0,0,0,0,,,,,,,,0,,,,,,,,12/31/2026,OUT,
 Jamal Rule,CPT,NEB,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 12:00PM (UF @ NEB),13200,45496326,9.26,13.51,0.7,39.6,,56.5,19.5,,,0.5,,,,n/a,FLA @ NEB,Florida @ Nebraska,Raymond James Stadium,outdoor,ESPN,12/31/2026,,
-Kenny Darby,WR,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),6800,45480717,11.97,13.48,1.76,20.4,,,34.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,D,Breaking
+Kenny Darby,WR,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),6800,45480717,11.97,13.48,1.76,20.4,,,34.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,Q,Breaking
 Kamari Moulton,RB,IOWA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493735,15.93,13.34,15.93,3,,,,,,,,,,,,,,,,1/1/2027,,
 Carson Hansen,RB,PSU,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),8800,45480709,10.39,13.27,1.18,26.4,,34.5,,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,,
 Ryelan Morris,CPT,BAY,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 7:30PM (BAY @ MIZZ),9300,45496620,10.01,13.23,1.08,27.9,,24.5,,,,,,,,n/a,BAY @ MIZZ,Baylor @ Missouri,Reliant Stadium,retractable_dome,ESPN,12/31/2026,,
@@ -293,7 +293,7 @@ Naeshaun Montgomery,CPT,MIZZ,Showdown Captain Mode,12/31/2026,Showdown Captain M
 Jamal Polite Jr.,CPT,ISU,Showdown Captain Mode,1/2/2026,Showdown Captain Mode Showdown Captain Mode 1/2 7:30PM (ISU @ LSU),8700,45548982,9.32,12.68,1.07,26.1,,,,,,,,,,,,,,,,1/2/2027,,
 Eli Finley,WR,LT,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",3000,45538256,0,0,0,0,,,,,,,,0,,,,,,,,1/2/2027,OUT,
 Benjamin Brahmer,CPT,PSU,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),7200,45480807,10.68,12.64,1.48,21.6,,,30,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/30/2026,,
-Kenny Darby,WR,UK,Night,12/30/2026,"Night Night 12/30 3:00PM, 2 Games",5200,45480303,11.97,12.62,2.3,15.6,,,34.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,D,Breaking
+Kenny Darby,WR,UK,Night,12/30/2026,"Night Night 12/30 3:00PM, 2 Games",5200,45480303,11.97,12.62,2.3,15.6,,,34.5,,,,,,,n/a,PSU @ UK,Penn St @ Kentucky,Nissan Stadium,outdoor,ESPN,12/30/2026,Q,Breaking
 Deuce Lawrence,RB,WAKE,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 8:00PM (TEX @ WAKE),7400,45493530,10.21,12.61,1.38,22.2,,,,,,,,,,,,,,,,1/1/2027,,
 LJ Martin,RB,BYU,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",6600,45491465,10.8,12.6,1.64,19.8,,,,,,,,,,,,,,,,1/1/2027,,
 LJ Martin,RB,BYU,Night,1/1/2026,"Night Night 1/1 4:00PM, 2 Games",6600,45493165,10.8,12.6,1.64,19.8,,,,,,,,,,,,,,,,1/1/2027,,
@@ -343,7 +343,7 @@ Vernell Brown III,WR,UF,Showdown Captain Mode,12/31/2026,Showdown Captain Mode S
 Jonathan Hatton Jr.,CPT,OU,Showdown Captain Mode,1/2/2026,Showdown Captain Mode Showdown Captain Mode 1/2 12:00PM (OU @ WISC),10200,45549724,6.97,11.7,0.68,30.6,,,,,,,,,,,,,,,,1/2/2027,,
 Walker Lyons,CPT,BYU,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 4:00PM (BYU @ UGA),5700,45493912,10.33,11.69,1.81,17.1,,,,,,,,,,,,,,,,1/1/2027,,
 Marcus Calwise Jr.,CPT,LT,Showdown Captain Mode,1/2/2026,Showdown Captain Mode Showdown Captain Mode 1/2 3:30PM (MEM @ LT),1500,45549169,13.49,11.69,8.99,4.5,,,,,,,,,,,,,,,,1/2/2027,D,
-CJ Baxter,RB,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),8600,45480710,8.14,11.67,0.95,25.8,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/30/2026,Q,Breaking
+CJ Baxter,RB,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Showdown Captain Mode 12/30 3:00PM (PSU @ UK),8600,45480710,0,0,0,0,,,,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/30/2026,OUT,Breaking
 Jamal Rule,RB,NEB,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 12:00PM (UF @ NEB),8800,45496252,9.26,11.66,1.05,26.4,,56.5,19.5,,,0.5,,,,n/a,FLA @ NEB,Florida @ Nebraska,Raymond James Stadium,outdoor,ESPN,12/31/2026,,
 Mark Bowman,CPT,USC,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 3:45PM (USC @ MISS),6600,45496792,9.88,11.66,1.5,19.8,,,29,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/31/2026,,
 Ty Clark III,RB,WAKE,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",4000,45491546,0,0,0,0,,,,,,,,0,,,,,,,,1/1/2027,OUT,
@@ -427,7 +427,7 @@ Jason Patterson,CPT,UK,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Sh
 Craig Dandridge,WR,UGA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 4:00PM (BYU @ UGA),5600,45493714,8.74,10.35,1.56,16.8,,,,,,,,,,,,,,,,1/1/2027,,
 Koby Howard,WR,PSU,Night,12/30/2026,"Night Night 12/30 3:00PM, 2 Games",5500,45480264,8.76,10.31,1.59,16.5,,,,,,,,,,,,,,,,12/30/2026,,
 Dramekco Green,RB,SMU,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 2:00PM (SMU @ UCLA),8200,45496402,7.14,10.28,0.87,24.6,,18,,,,,,,,n/a,SMU @ UCLA,SMU @ UCLA,Sun Bowl,outdoor,CBS/Paramount+,12/31/2026,,
-CJ Baxter,RB,UK,Night,12/30/2026,"Night Night 12/30 3:00PM, 2 Games",6200,45480045,8.14,10.23,1.31,18.6,,,,,,,,,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/30/2026,Q,Breaking
+CJ Baxter,RB,UK,Night,12/30/2026,"Night Night 12/30 3:00PM, 2 Games",6200,45480045,0,0,0,0,,,,,,,,0,,12/30/1899,n/a,n/a,n/a,n/a,n/a,12/30/2026,OUT,Breaking
 Jack Foley,WR,WAKE,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 8:00PM (TEX @ WAKE),7200,45493531,7.37,10.22,1.02,21.6,,,,,,,,,,,,,,,,1/1/2027,,
 Jamal Polite Jr.,WR,ISU,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",4600,45537977,9.32,10.22,2.03,13.8,,,,,,,,,,,,,,,,1/2/2027,,
 Jamal Polite Jr.,WR,ISU,Night,1/2/2026,"Night Night 1/2 4:30PM, 2 Games",4600,45549553,9.32,10.22,2.03,13.8,,,,,,,,,,,,,,,,1/2/2027,,
