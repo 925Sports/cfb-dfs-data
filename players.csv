@@ -30,8 +30,8 @@ Darian Mensah,QB,MIA,Showdown Captain Mode,12/30/2026,Showdown Captain Mode Show
 John Mateer,QB,OU,Showdown Captain Mode,1/2/2026,Showdown Captain Mode Showdown Captain Mode 1/2 12:00PM (OU @ WISC),10600,45549637,21.21,23.33,2,31.8,,,,,,,,,,,,,,,,1/2/2027,,
 Mason Welch,CPT,LT,Showdown Captain Mode,1/2/2026,Showdown Captain Mode Showdown Captain Mode 1/2 3:30PM (MEM @ LT),13800,45549124,18.64,23.19,1.35,41.4,,,,,,,,,,,,,,,,1/2/2027,,
 CJ Carr,CPT,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),15900,45493816,17.02,23.16,1.07,47.7,,,,,,,,,,,,,,,,1/1/2027,,
-Jackson Harris,WR,LSU,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",7100,45537938,23.63,23.16,3.33,21.3,,,,,,,,,,,,,,,,1/2/2027,D,Breaking
-Jackson Harris,WR,LSU,Night,1/2/2026,"Night Night 1/2 4:30PM, 2 Games",7100,45549288,23.63,23.16,3.33,21.3,,,,,,,,,,,,,,,,1/2/2027,D,
+Jackson Harris,WR,LSU,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",7100,45537938,23.63,23.16,3.33,21.3,,,,,,,,,,,,,,,,1/2/2027,D,
+Jackson Harris,WR,LSU,Night,1/2/2026,"Night Night 1/2 4:30PM, 2 Games",7100,45549288,23.63,23.16,3.33,21.3,,,,,,,,,,,,,,,,1/2/2027,D,Breaking
 Trent Mosley,CPT,USC,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 3:45PM (USC @ MISS),14400,45496764,18.65,23.07,1.29,43.2,,,54.5,,,,,,,n/a,USC @ MISS,USC  @ Ole Miss,Allegiant Stadium,dome,ESPN,12/31/2026,,
 Sam Leavitt,QB,LSU,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",8700,45537663,22.24,23.01,2.56,26.1,,,,,,,,,,,,,,,,1/2/2027,,
 Sam Leavitt,QB,LSU,Night,1/2/2026,"Night Night 1/2 4:30PM, 2 Games",8700,45549283,22.24,23.01,2.56,26.1,,,,,,,,,,,,,,,,1/2/2027,,
@@ -1286,7 +1286,7 @@ Jordon Harris,CPT,MIZZ,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Sh
 Spencer Barnett,K,TEX,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 8:00PM (TEX @ WAKE),5400,45493540,0,3.24,0,16.2,,,,,,,,,,,,,,,,1/1/2027,,
 Jake Collett,K,TEX,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 8:00PM (TEX @ WAKE),5400,45493541,0,3.24,0,16.2,,,,,,,,,,,,,,,,1/1/2027,,
 Gianni Spetic,K,TEX,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 8:00PM (TEX @ WAKE),5400,45493542,0,3.24,0,16.2,,,,,,,,,,,,,,,,1/1/2027,,
-Brady Vodicka,QB,LT,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",5400,45537693,0,3.24,0,16.2,,,,,,,,,,,,,,,,1/2/2027,,
+Brady Vodicka,QB,LT,Saturday,1/2/2026,"Saturday Saturday 1/2 12:00PM, 4 Games",5400,45537693,0,3.24,0,16.2,,,,,,,,,,,,,,,,1/2/2027,,Breaking
 Kam Shanks,CPT,WAKE,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 8:00PM (TEX @ WAKE),5400,45493624,0,3.24,0,16.2,,,,,,,,,,,,,,,,1/1/2027,,
 Tucker Ashcraft,CPT,USC,Showdown Captain Mode,12/31/2026,Showdown Captain Mode Showdown Captain Mode 12/31 3:45PM (USC @ MISS),1500,45496814,2.93,3.24,1.95,4.5,,,,,,,,,,,,,,,,12/31/2026,,
 Kedren Young,CPT,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493889,2.93,3.24,1.95,4.5,,,,,,,,,,,,,,,,1/1/2027,,
@@ -2134,7 +2134,7 @@ Austin Ratigan,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:
 Henry Garrity,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",3000,45492002,0,1.8,0,9,,,,,,,,,,,,,,,,1/1/2027,,
 Brayden Robinson,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",3000,45492005,0,1.8,0,9,,,,,,,,,,,,,,,,1/1/2027,Q,
 Bubba Frazier,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",3000,45492011,0,1.8,0,9,,,,,,,,,,,,,,,,1/1/2027,,
-Logan Saldate,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",3000,45492017,0,1.8,0,9,,,,,,,,,,,,,,,,1/1/2027,,
+Logan Saldate,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",3000,45492017,0,1.8,0,9,,,,,,,,,,,,,,,,1/1/2027,,Breaking
 Devin Fitzgerald,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",3000,45492020,0,1.8,0,9,,,,,,,,,,,,,,,,1/1/2027,,
 Xavier Southall,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",3000,45492026,0,1.8,0,9,,,,,,,,,,,,,,,,1/1/2027,,
 Dylan Faison,WR,ND,Friday 3-Game,1/1/2026,"Friday 3-Game Friday 3-Game 1/1 12:00PM, 3 Games",3000,45492029,0,1.8,0,9,,,,,,,,,,,,,,,,1/1/2027,,
@@ -2531,7 +2531,7 @@ O'Lontae Dean,CPT,IOWA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Show
 Kurt Smith,CPT,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493892,0,0.9,0,4.5,,,,,,,,,,,,,,,,1/1/2027,,
 Matt Williams,CPT,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493894,0,0.9,0,4.5,,,,,,,,,,,,,,,,1/1/2027,,
 Brevin Doll,CPT,IOWA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493896,0,0.9,0,4.5,,,,,,,,,,,,,,,,1/1/2027,,
-Logan Saldate,CPT,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493898,0,0.9,0,4.5,,,,,,,,,,,,,,,,1/1/2027,,
+Logan Saldate,CPT,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493898,0,0.9,0,4.5,,,,,,,,,,,,,,,,1/1/2027,,Breaking
 Devin Fitzgerald,CPT,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493906,0,0.9,0,4.5,,,,,,,,,,,,,,,,1/1/2027,,
 Mason Woods,CPT,IOWA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493913,0,0.9,0,4.5,,,,,,,,,,,,,,,,1/1/2027,,
 Bubba Frazier,CPT,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1500,45493920,0,0.9,0,4.5,,,,,,,,,,,,,,,,1/1/2027,,
@@ -2850,7 +2850,7 @@ O'Lontae Dean,RB,IOWA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showd
 Kurt Smith,RB,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493741,0,0.6,0,3,,,,,,,,,,,,,,,,1/1/2027,,
 Matt Williams,RB,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493743,0,0.6,0,3,,,,,,,,,,,,,,,,1/1/2027,,
 Brevin Doll,RB,IOWA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493745,0,0.6,0,3,,,,,,,,,,,,,,,,1/1/2027,,
-Logan Saldate,WR,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493748,0,0.6,0,3,,,,,,,,,,,,,,,,1/1/2027,,
+Logan Saldate,WR,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493748,0,0.6,0,3,,,,,,,,,,,,,,,,1/1/2027,,Breaking
 Devin Fitzgerald,WR,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493756,0,0.6,0,3,,,,,,,,,,,,,,,,1/1/2027,,
 Mason Woods,WR,IOWA,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493764,0,0.6,0,3,,,,,,,,,,,,,,,,1/1/2027,,
 Bubba Frazier,WR,ND,Showdown Captain Mode,1/1/2026,Showdown Captain Mode Showdown Captain Mode 1/1 12:00PM (IOWA @ ND),1000,45493770,0,0.6,0,3,,,,,,,,,,,,,,,,1/1/2027,,
