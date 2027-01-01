@@ -1,13 +1,12 @@
 event_id,commence_time,home_team,away_team,spread_home,spread_away,total,ml_home,ml_away,n_books
-6fb5560b2b032d7240a494cbc5000df2,2026-12-31T20:50:42Z,Ole Miss Rebels,USC Trojans,-1.31,1.31,65.58,-130.46,5.69,13
-ed40f38985b21820efafde652ce12530,2027-01-01T00:30:00Z,Missouri Tigers,Baylor Bears,-3.42,3.42,46.08,-169.58,141.21,19
-366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,-10.21,10.21,43.79,-407.37,313.63,19
-876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,-17.47,17.47,49.63,-954.84,610.05,19
-5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,3.47,-3.47,43.55,148.47,-178.26,19
-497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,2.47,-2.47,38.32,114.68,-137.63,19
-500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,10.68,-10.68,55.42,324.05,-422.74,19
-93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,-10.19,10.19,44.22,-411.11,313.67,18
-6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,-6.79,6.79,52.58,-269.37,217.05,19
+ed40f38985b21820efafde652ce12530,2027-01-01T00:36:17Z,Missouri Tigers,Baylor Bears,-5.62,5.62,56.04,-383.69,263.38,13
+366e07cb355b054b5747aa173e789f93,2027-01-01T17:00:00Z,Notre Dame Fighting Irish,Iowa Hawkeyes,-10.26,10.26,43.79,-417.37,319.16,19
+876cebe00ff18f156e21963b04d2db57,2027-01-01T21:00:00Z,Georgia Bulldogs,BYU Cougars,-17.61,17.61,49.61,-960.11,612.42,19
+5baeead62b33b3045724e68cfa228992,2027-01-02T01:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,3.5,-3.5,43.53,145.58,-174.89,19
+497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,2.32,-2.32,38.32,111.53,-133.58,19
+500a7e732e1d2743b1e412c987f7a7be,2027-01-02T20:30:00Z,Louisiana Tech Bulldogs,Memphis Tigers,10.68,-10.68,54.74,324.58,-424.58,19
+93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,-10.19,10.19,44.17,-410.0,312.83,18
+6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:30:00Z,LSU Tigers,Iowa State Cyclones,-6.79,6.79,52.58,-270.16,217.32,19
 7ceb6c8ea561e231bbe6ea39b5259f7d,2027-01-15T00:30:00Z,Texas Longhorns,BYU Cougars,-6.5,6.5,44.5,-252.5,205.0,2
 0a6f35ed622c81bbdbe44f5cb7e40082,2027-01-15T00:30:00Z,Wake Forest Demon Deacons,BYU Cougars,-3.25,3.25,53.0,-158.5,132.0,2
 962916610bbe937795f6f29a51d87d11,2027-01-15T00:30:00Z,Georgia Bulldogs,Texas Longhorns,-9.75,9.75,45.0,-390.0,305.0,2
