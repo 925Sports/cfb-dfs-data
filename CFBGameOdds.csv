@@ -1,9 +1,9 @@
 event_id,commence_time,home_team,away_team,spread_home,spread_away,total,ml_home,ml_away,n_books
-497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,1.26,-1.26,38.5,-72.11,-117.11,19
-500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,13.55,-13.55,54.55,392.84,-539.68,19
-5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,3.34,-3.34,49.55,148.79,-178.32,19
-93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,-9.89,9.89,43.53,-417.61,317.89,18
-6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,-6.47,6.47,52.97,-255.26,206.95,19
+497a309c88d6879588346836f8b74c4f,2027-01-02T17:00:00Z,Wisconsin Badgers,Oklahoma Sooners,0.32,-0.32,38.37,-94.69,-113.56,19
+500a7e732e1d2743b1e412c987f7a7be,2027-01-02T21:00:00Z,Louisiana Tech Bulldogs,Memphis Tigers,13.84,-13.84,54.5,406.0,-558.0,19
+5baeead62b33b3045724e68cfa228992,2027-01-02T21:00:00Z,Wake Forest Demon Deacons,Texas Longhorns,3.37,-3.37,49.58,149.42,-179.05,19
+93abbd32f55bb5a1000a9fb5cb0081dd,2027-01-02T21:30:00Z,North Dakota State Bison,Ohio Bobcats,-10.0,10.0,43.53,-408.17,312.06,18
+6e7f804bac7b9e6f87abf27f6a6c065f,2027-01-03T00:50:00Z,LSU Tigers,Iowa State Cyclones,-6.37,6.37,53.55,-254.47,206.53,19
 962916610bbe937795f6f29a51d87d11,2027-01-15T00:30:00Z,Georgia Bulldogs,Texas Longhorns,-9.75,9.75,45.0,-412.5,325.0,2
 e3fbd4373e1cad4764c4b085cf0edcd4,2027-01-15T00:31:00Z,Georgia Bulldogs,Wake Forest Demon Deacons,-13.0,13.0,55.0,-550.0,405.0,2
-a9323f3671761db3d8268f78f341cfd1,2027-01-16T00:30:00Z,Utah Utes,Notre Dame Fighting Irish,6.0,-6.0,56.7,179.0,-220.33,15
+a9323f3671761db3d8268f78f341cfd1,2027-01-16T00:30:00Z,Utah Utes,Notre Dame Fighting Irish,5.84,-5.84,56.72,177.38,-217.69,16
